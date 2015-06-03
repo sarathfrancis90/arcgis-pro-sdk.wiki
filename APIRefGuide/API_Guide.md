@@ -1040,11 +1040,11 @@ Additionally if the constructor or method:
         }
 ```
 
-Note: for generic params or return types (e.g. Func<T>), describe T.
+Note: for generic params or return types (e.g. Func\<T>), describe T.
 
 ![Amethod method.png](images/APIRefGuide/Amethod method.png "API Documentation reference - AMethod method")  
 
-####For return types of Task or Task <T>:
+####For return types of Task or Task \<T>:
 
 Per MSDN
 
