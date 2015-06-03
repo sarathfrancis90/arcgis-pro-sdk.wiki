@@ -1237,7 +1237,7 @@ The following HTML markup can be used to include (but not limited to):
 
 Add paragraphs, tables, and lists to your triple-slash comments to add some additional structure. Most commonly this will be in the __remarks__ section of a particular header where you will be writing most of your content.
 
-   1. Paragraph. Paragraphs use the <para>new paragraph of text</para> tags. Place them within the remarks xml element as needed.
+   1. Paragraph. Paragraphs use the <para>new paragraph of text \</para> tags. Place them within the remarks xml element as needed.
 
    2. Lists. Lists can be bulleted or numbered. A bulleted list is formatted as follows:
 
