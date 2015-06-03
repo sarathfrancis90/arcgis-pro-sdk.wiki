@@ -421,11 +421,11 @@ public int GetInt32()
 …
 ```
 
-####For return types of Task or Task <T>:
+####For return types of Task or Task \<T>:
 
 Per MSDN
 
-If your method returns Task use this return statement pattern: A Task that represents <MethodName>
+If your method returns Task use this return statement pattern: A Task that represents `<MethodName>`
 
 ```c#
 /// <returns>
@@ -434,7 +434,7 @@ If your method returns Task use this return statement pattern: A Task that repre
 public Task MoveBookmark(Bookmark bookmark, int newIndex)
 ```
 
-If your method returns Task<T> use this return statement pattern: A Task returning a <Describe T Here>. 
+If your method returns Task'<T>' use this return statement pattern: A Task returning a <Describe T Here>. 
 
 ```c#
 /// <returns>
