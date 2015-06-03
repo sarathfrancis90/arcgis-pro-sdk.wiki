@@ -45,7 +45,7 @@
    * [Fields and Enums](API_Guide#fields-and-enums)
    * [Properties](API_Guide#properties)
    * [Constructors and Methods](API_Guide#constructors-and-methods)
-   * [For return types of Task or Task \<T\>:](API_Guide#for-return-types-of-task-or-task-<T>)
+   * [For return types of Task or Task \<T\>:](API_Guide#for-return-types-of-task-or-task-T)
    * [Events](API_Guide#events)
    * [Protected Methods in Public Sealed Classes](API_Guide#protected-methods-in-public-sealed-classes)
   * [Step 5: Review your Edits](API_Guide#step-5-review-your-edits)
