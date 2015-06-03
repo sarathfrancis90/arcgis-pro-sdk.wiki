@@ -17,7 +17,7 @@
   * [For Methods with Optional\default parameters](API_Guide#for-methods-with-optionaldefault-parameters)
   * [Synchronous API Methods that must be called on a specific thread.](API_Guide#synchronous-api-methods-that-must-be-called-on-a-specific-thread)
   * [For return types:](API_Guide#for-return-types)
-  * [For return types of Task or Task \<T\>\:](API_Guide#for-return-types-of-task-or-task-T:)
+  * [For return types of Task or Task \<T\>\:](API_Guide#for-return-types-of-task-or-task-<T>)
  * [For Protected Methods](API_Guide#for-protected-methods)
  * [For value within an Enum](API_Guide#for-value-within-an-enum)
  * [For Assembly and Namespace description](API_Guide#for-assembly-and-namespace-description)
