@@ -14,22 +14,22 @@ The purpose of this guide is to provide you, the author, with step by step instr
 ##Prerequisites
 
 You will need the following software installed to author Reference API content:
-* Either Visual Studio 2012 and Visual Studio Update 4 (or the latest update if it has since revíd since this document was written). Note: the version of Visual Studio should always exactly match the version of the solution (.sln) files used for the __ArcGIS Professional code base__ (not the version used for the SDK or samples). This version will change over time.
+* Either Visual Studio 2012 and Visual Studio Update 4 (or the latest update if it has since rev‚Äôd since this document was written). Note: the version of Visual Studio should always exactly match the version of the solution (.sln) files used for the __ArcGIS Professional code base__ (not the version used for the SDK or samples). This version will change over time.
 * [Visual Studio Spell Checker extension](http://visualstudiogallery.msdn.microsoft.com/7c8341f1-ebac-40c8-92c2-476db8d523ce)
 * <a href = "\\esri.com\Software\Desktop\DesktopA-L\Innovasys\DocumentX\2013">Document! X for Innovasys.</a>. This requires a license. You must request this software through your Manager
-* [Star Team ñ the install document](http://devinfo/sites/DeveloperCentral/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2fsites%2fDeveloperCentral%2fShared%20Documents%2fStarTeam%20Documents&View=%7b4652831D%2d65B5%2d47FC%2d9D7D%2d4388EC6DFC2A%7d)
+* [Star Team ‚Äì the install document](http://devinfo/sites/DeveloperCentral/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2fsites%2fDeveloperCentral%2fShared%20Documents%2fStarTeam%20Documents&View=%7b4652831D%2d65B5%2d47FC%2d9D7D%2d4388EC6DFC2A%7d)
 
 Additionally, you may choose to download the [CSharp code comment examples](https://devtopia.esri.com/ArcGISPro-SDK/win-net-documentation) on devtopia. It is a Visual Studio solution containing various csharp source files each illustrating different formatting and structuring techniques for code comments.
 
 ##Setting up for check in/out of Star Team
-In order to successfully update Triple Slash ì\\\î changes to source code, PEís need to understand a few things about the development process like:
+In order to successfully update Triple Slash ‚Äú\\\‚Äù changes to source code, PE‚Äôs need to understand a few things about the development process like:
 * Installing and then updating ArcGIS Pro using GetBuild batch files,
 * Pulling source code from StarTeam and checking it back in,
 * Keeping source code synchronized with Pro build numbers.
 Note to Product Engineers: 
-* Triple Slash ì\\\î documentation requires that you read and write source code files from StarTeam.  This means that you need the appropriate StarTeam permissions.  
+* Triple Slash ‚Äú\\\‚Äù documentation requires that you read and write source code files from StarTeam.  This means that you need the appropriate StarTeam permissions.  
 * It is recommended that you have direct access to a machine in Redlands (it can be via remote desktop) because you will be running GetBuild  batch scripts that update your ArcGIS Pro build with current files.  If you are updating a remote machine, it could take a very long time.
-* It is also recommended that you uninstall ArcMap from the machine that is being used to update ì\\\î doc.  It may not affect the ì\\\î process but it does have some negative affect on the registry for some developers.
+* It is also recommended that you uninstall ArcMap from the machine that is being used to update ‚Äú\\\‚Äù doc.  It may not affect the ‚Äú\\\‚Äù process but it does have some negative affect on the registry for some developers.
 The following steps assume you do NOT have ArcGIS Pro installed on your machine and there is NOT a folder called **C:\ArcGIS already on your local machine**.
 
 ###Install ArcGIS Pro
@@ -44,7 +44,7 @@ You will only install Pro manually from a .MSI file once.  All subsequent update
 	Be sure to install into the C:\ArcGIS folder (NOT the default Program Files folder)
 
 
-![Destination_folder.png](../images/APIRefGuide/Destination_folder.png "ArcGIS installation - destination folder")
+![Destination_folder.png](images/APIRefGuide/Destination_folder.png "ArcGIS installation - destination folder")
 
 
 ###Run GetBuildRelease.bat
@@ -57,7 +57,7 @@ First, you need to download the batch files from Star Team onto your local drive
 
 Next you will build a folder structure on your local drive (within C:\ArcGIS) to store Star Team GetBuild batch files.  
 
-**Step 2**:  Find the ArcGIS\SharedArcGIS folder in StarTeam. Right-click the **SharedArcGIS** folder and select ìCreate Working Foldersî.  
+**Step 2**:  Find the ArcGIS\SharedArcGIS folder in StarTeam. Right-click the **SharedArcGIS** folder and select ‚ÄúCreate Working Folders‚Äù.  
 
 ![Create_working_folders.png](../images/APIRefGuide/Create_working_folders.png "Run GetBuildRelease - Create working folders")
 
@@ -67,7 +67,7 @@ Next you will build a folder structure on your local drive (within C:\ArcGIS) to
 
 There are over 16K file that will be downloaded.  Many of the files in this shared folder are needed so you can complile your modified solutions.  There is also an SDK subfolder that will provide examples and code snippets.  
 
-**Step 4**: Right-click Status: Missing (xxx items) and select **Check Out All Ö,** select Current revision and click OK.  
+**Step 4**: Right-click Status: Missing (xxx items) and select **Check Out All ‚Ä¶,** select Current revision and click OK.  
 
 ![Check_out_all.png](../images/APIRefGuide/Check_out_all.png "Run GetBuildRelease - Check out All") 
 
@@ -83,7 +83,7 @@ This can take a while but it is a one time check-out.
 
 This may not happen often, but sometimes you don't want to move to the currently available build of Pro (because there could be known issues with it, you may want to roll back to another build for testing, etc).  For these cases, there is a file you can edit that allows you to control exactly which build of the software gets installed locally when you run GetBuildRelease.bat.  
 
-To do this ñ Open the C:\ArcGIS\SharedArcGIS\Build\GetBuildScripts\__GetBuildScript.ps1__ file in NotePad and modify the second line to include the build number between the two double quotes.  
+To do this ‚Äì Open the C:\ArcGIS\SharedArcGIS\Build\GetBuildScripts\__GetBuildScript.ps1__ file in NotePad and modify the second line to include the build number between the two double quotes.  
 
 ![Get_build_Script.png](../images/APIRefGuide/Get_build_Script.png "Run GetBuildRelease - Get Build Script")
 
@@ -96,7 +96,7 @@ Similar to the steps above, you are going to create additional Working folders. 
 
 **Step 1**: If necessary, open Star Team to the ArcGIS11-Gold view.  
 
-**Step 2**: **Go to View--> Select ConfigurationÖ** then check the Labeled configuration / build number that matches your ArcGIS Pro install build number.  In the example below, the local install is for build 2971.  
+**Step 2**: **Go to View--> Select Configuration‚Ä¶** then check the Labeled configuration / build number that matches your ArcGIS Pro install build number.  In the example below, the local install is for build 2971.  
 
 ![View_Configuration.png](../images/APIRefGuide/View_Configuration.png "Check Out Source Code - View Configuration")
 
@@ -106,7 +106,7 @@ The status bar in the lower left-hand corner should update with the appropriate 
 	 
 **Step 3**: Create a working folders for:  
 
-ArcGIS\ArcGISDesktop\ServiceContracts ñ everyone needs this  
+ArcGIS\ArcGISDesktop\ServiceContracts ‚Äì everyone needs this  
 
 ArcGIS\ArcGISDesktop\ArcGISXXXX *  -  team specific folder(s)  
 
@@ -114,7 +114,7 @@ Create a working folder for your respective ArcGIS\ArcGISDesktop\ArcGISXXXX cont
 
 **Step 4**: Again, for each folder above make sure the file tab is active, then highlight that folder (in the TOC), then click the All Descendants button to display the StarTeam files. Finally right-click Status: Missing (xxx items) and select Check Out All and click OK.  
 
-**Note**: you donít need to set the label since youíve already configured it in Star Team.  I.e., the Current revision will use the label you set.  Setting the label (to the same one) wonít hurt either.  
+**Note**: you don‚Äôt need to set the label since you‚Äôve already configured it in Star Team.  I.e., the Current revision will use the label you set.  Setting the label (to the same one) won‚Äôt hurt either.  
 
 
 ##Quick Reference Guide
@@ -129,13 +129,13 @@ See notes above to run a GetBuild on a specific build number.
 
 Go to View --> Select Configuration.  
 
-**Step 3**: Check out all ìMissingî and ìOut Of Dateî files for all appropriate folders.  Be sure to check the All Descendants button first.  Use ìCheck OutÖî on the Status: Missing (xxx items) or Status: Out of Date (xx items) groups.
+**Step 3**: Check out all ‚ÄúMissing‚Äù and ‚ÄúOut Of Date‚Äù files for all appropriate folders.  Be sure to check the All Descendants button first.  Use ‚ÄúCheck Out‚Ä¶‚Äù on the Status: Missing (xxx items) or Status: Out of Date (xx items) groups.
 
 Basic rules:  
 
-* Be cautious to check out ìmodifiedî files from a labeled configuration because you may undo your changes.  
-* Never check out ìout of dateî files from the ìcurrentî configuration because the files may not have been compiled.  
-* Anything that is marked ìNot in Viewî is something that got removed. You will need to manually remove that file from your local folder structure.  
+* Be cautious to check out ‚Äúmodified‚Äù files from a labeled configuration because you may undo your changes.  
+* Never check out ‚Äúout of date‚Äù files from the ‚Äúcurrent‚Äù configuration because the files may not have been compiled.  
+* Anything that is marked ‚ÄúNot in View‚Äù is something that got removed. You will need to manually remove that file from your local folder structure.  
 
 To avoid these conflicts, it is best not to increment GetBuild by just a single build after changes were installed.  You want to make sure your changes have been installed into the source code.
 
@@ -153,19 +153,19 @@ To avoid these conflicts, it is best not to increment GetBuild by just a single 
 
 ![ArcGIS_Desktop_layouts.png](../images/APIRefGuide/ArcGIS_Desktop_layouts.png "Quick Reference Guide -  ArcGIS Desktop Layouts")
  
-Rule ñ you will make changes to the solution, but never check it into StarTeam, only check in .cs files.
+Rule ‚Äì you will make changes to the solution, but never check it into StarTeam, only check in .cs files.
 
 **Step 8**: __KNOW WHAT *.CS FILES TO EDIT!__  Talk to your developer. For the Layout team, these files are located under API\Models:
 
 ![CS_files.png](../images/APIRefGuide/CS_files.png "Quick Reference Guide CS files to edit")
 	 
-**Step 9**: Edit your ì\\\î documentation.  __Suggested workflow__ - the Layout team API developer, stubs out the Triple Slash comments in all the appropriate places.  This process makes it much easier for the PE to know exactly where they need to insert their documentation.
+**Step 9**: Edit your ‚Äú\\\‚Äù documentation.  __Suggested workflow__ - the Layout team API developer, stubs out the Triple Slash comments in all the appropriate places.  This process makes it much easier for the PE to know exactly where they need to insert their documentation.
 
 ![Layout_Models_Code.png](../images/APIRefGuide/Layout_Models_Code.png "Quick Reference Guide - layout Models code")
 	 
 **Step 10**: Correct typos and spelling using the Visual Studio spell checker extension.
 
-**Step 11**: Optionally, use the ìEdit Documentationî Document! X Visual Studio extension to preview how your documentation will look on the output.
+**Step 11**: Optionally, use the ‚ÄúEdit Documentation‚Äù Document! X Visual Studio extension to preview how your documentation will look on the output.
 
 **Step 12**: Save your solution.
 
@@ -175,7 +175,7 @@ Rule ñ you will make changes to the solution, but never check it into StarTeam, 
 
 **Step 15**: All source code changes must be associated with a CR.  __Create a CR__ for the Doc change (or use an existing CR). If it is a blanket CR for Doc changes that is fine. Assign yourself to the CR. 
 
-**Step 16**: Compare contents.  Right-click your modified item and select __Compare Contents__.  This allows your to verify the changes made.  If things donít look right, work with your developer.  In the graphic below, you see the original on the left and the modified file on the right.  In this example, the Dev only stubbed out the ///summary, not the remarks.  The revised version made the correction and added ì///î doc.
+**Step 16**: Compare contents.  Right-click your modified item and select __Compare Contents__.  This allows your to verify the changes made.  If things don‚Äôt look right, work with your developer.  In the graphic below, you see the original on the left and the modified file on the right.  In this example, the Dev only stubbed out the ///summary, not the remarks.  The revised version made the correction and added ‚Äú///‚Äù doc.
 
 ![Compare_Contents.png](../images/APIRefGuide/Compare_Contents.png "Quick Reference Guide Compare Contents") 
 
@@ -200,7 +200,7 @@ You do NOT need to comment any internal classes or methods. For details on how t
 
 Add a summary and remarks xml code comment element. The summary is a single line. The remarks can be multiple lines using <para></para> tags for additional structuring of content. Begin the summary sentence with a verb. 
 
-For example: ìOpens the, Creates the, Returns the, Responds to, Represents a, Provides access to, etc.î
+For example: ‚ÄúOpens the, Creates the, Returns the, Responds to, Represents a, Provides access to, etc.‚Äù
 
 ```c#
 /// <summary>
@@ -244,7 +244,7 @@ public interface IDisplayTable
 
 ###For Enums:
 
-Add a summary. Begin the summary with the phrase __"SpecifiesÖî__
+Add a summary. Begin the summary with the phrase __"Specifies‚Ä¶‚Äù__
 
 ```c#
    /// <summary>
@@ -261,7 +261,7 @@ Fields should __not__ be in the public API with the exception of public const (i
 
 ###For Properties:
 
-Add a summary. If the Property is a __ìgetterî__, start the summary with the phrase ìGets theÖî or ìGets if theÖî. If the Property is a __ìsetterî__, start the summary with the phrase ìSets theÖî or ìSets if theÖî. If the Property is both a __ìgetterî__ and __ìsetterî__, start the summary with the phrase ìGets or sets theÖî or ìGets and sets if theÖî.
+Add a summary. If the Property is a __‚Äúgetter‚Äù__, start the summary with the phrase ‚ÄúGets the‚Ä¶‚Äù or ‚ÄúGets if the‚Ä¶‚Äù. If the Property is a __‚Äúsetter‚Äù__, start the summary with the phrase ‚ÄúSets the‚Ä¶‚Äù or ‚ÄúSets if the‚Ä¶‚Äù. If the Property is both a __‚Äúgetter‚Äù__ and __‚Äúsetter‚Äù__, start the summary with the phrase ‚ÄúGets or sets the‚Ä¶‚Äù or ‚ÄúGets and sets if the‚Ä¶‚Äù.
 
 ```c#
 /// <summary>
@@ -274,7 +274,7 @@ public string Name
     }
 ```
 
-Use the <value> tag to create a ìProperty Valueî section underneath your property ìsignatureî on the output topic page.  
+Use the <value> tag to create a ‚ÄúProperty Value‚Äù section underneath your property ‚Äúsignature‚Äù on the output topic page.  
 
 ```c#
 /// <summary>
@@ -297,9 +297,9 @@ Use the <value> tag to create a ìProperty Valueî section underneath your propert
 
 ###For Events:
 
-Add a summary. Begin the summary with the phrase ìOccurs whenÖî. 
+Add a summary. Begin the summary with the phrase ‚ÄúOccurs when‚Ä¶‚Äù. 
 
-If an event is a CompositePresentationEvent, add a summary that begins with ìOccurs whenÖî and document the event class methods using the guidance for Methods and Constructors.
+If an event is a CompositePresentationEvent, add a summary that begins with ‚ÄúOccurs when‚Ä¶‚Äù and document the event class methods using the guidance for Methods and Constructors.
 
 ```c#
 /// <summary>
@@ -309,27 +309,27 @@ If an event is a CompositePresentationEvent, add a summary that begins with ìOcc
     /// <summary>
     /// Subscribe to the FooEvent.
     /// </summary>
-///<returns><see cref=îArcGIS.Core.Events.SubscriptionTokenî/></returns>
-    public static SubscriptionToken Subscribe(Ö) {}
+///<returns><see cref=‚ÄùArcGIS.Core.Events.SubscriptionToken‚Äù/></returns>
+    public static SubscriptionToken Subscribe(‚Ä¶) {}
 
     /// <summary>
     /// Unsubscribe from the FooEvent
     /// </summary>
-    public static void Unsubscribe(Ö) { }
+    public static void Unsubscribe(‚Ä¶) { }
 
     /// <exclude></exclude>
-    protected override void OnSubscribe(Ö) { }
+    protected override void OnSubscribe(‚Ä¶) { }
 
 /// <exclude></exclude>
-   protected override void OnUnsubscribe(Ö) { }
+   protected override void OnUnsubscribe(‚Ä¶) { }
   }
 ```
 
-Note that the OnSubscribe and OnUnsubscribe methods are protected within a __public sealed__ class and so are __excluded__ from the public API reference with an ì<exclude></exclude>î comment. Refer to the section __Excluding Types and Members from the API Reference__ section for details.
+Note that the OnSubscribe and OnUnsubscribe methods are protected within a __public sealed__ class and so are __excluded__ from the public API reference with an ‚Äú<exclude></exclude>‚Äù comment. Refer to the section __Excluding Types and Members from the API Reference__ section for details.
 
 ###For Methods and Constructors:
 
-Add a summary. Begin the summary with a verb. For example: Opens the, Creates the, Returns the, Responds to, Represents a, Provides access to, etc. Add a remarks as necessary (at the authorís discretion). Document all parameters and the return value. Document all exceptions that can be thrown by the method using an <exception></exception> tag for each. Add a remarks as necessary (at the authorís discretion). 
+Add a summary. Begin the summary with a verb. For example: Opens the, Creates the, Returns the, Responds to, Represents a, Provides access to, etc. Add a remarks as necessary (at the author‚Äôs discretion). Document all parameters and the return value. Document all exceptions that can be thrown by the method using an <exception></exception> tag for each. Add a remarks as necessary (at the author‚Äôs discretion). 
 
 ```c#
 /// <summary>
@@ -351,7 +351,7 @@ Corresponding help as seen through the Intellisense in Visual Studio:
 
 ####For Methods with parameters:
 
-To specify parameters that are types in Pro, please use ìcrefî. Examples:
+To specify parameters that are types in Pro, please use ‚Äúcref‚Äù. Examples:
 
 ```c#
 /// <summary>
@@ -373,7 +373,7 @@ To specify the default values for optional parameters in a method, use the follo
 
 It is common in the API for synchronous methods to throw an exception if they are called from the wrong thread. Thread affinity should be explicitly documented in the <summary></summary> section of the method header as follows:
 
-	1. If a method needs to be called on the MCT (Main CIM Thread) add the following text to the summary ìThis method must be called on the MCT. Use QueuedTask.Runî:
+	1. If a method needs to be called on the MCT (Main CIM Thread) add the following text to the summary ‚ÄúThis method must be called on the MCT. Use QueuedTask.Run‚Äù:
 
 ``` c#
 /// <summary>
@@ -382,7 +382,7 @@ It is common in the API for synchronous methods to throw an exception if they ar
 /// </summary>
 ```
 
-	2. If a method needs to be called on the UI Thread add the following text to the summary ìThis method must be called on the UI thread.î:
+	2. If a method needs to be called on the UI Thread add the following text to the summary ‚ÄúThis method must be called on the UI thread.‚Äù:
 
 ```c#
 /// <summary>
@@ -397,28 +397,28 @@ Be sure to add the <exception></exception> tags for the exceptions resulting fro
 
 ####For return types:
 
-If your method returns a type that is documented in the ArcGIS Pro API Guide (one of the Pro types such as a ìBookmarkî), you have to create a ìcrefî for that object. This allows direct linking to that type.  If your method returns a string, an int or double, it is optional to create a ìcrefî to link it to msdn.
+If your method returns a type that is documented in the ArcGIS Pro API Guide (one of the Pro types such as a ‚ÄúBookmark‚Äù), you have to create a ‚Äúcref‚Äù for that object. This allows direct linking to that type.  If your method returns a string, an int or double, it is optional to create a ‚Äúcref‚Äù to link it to msdn.
 
 A few examples:
 
 ```c#
 /// <returns><see cref="ArcGIS.Desktop.Layouts.Models.Element.CIMEelement"/></returns>
 public CIMElement GetCIMElement()
-Ö
+‚Ä¶
 
 /// <returns><see cref="ArcGIS.Desktop.Mapping.Bookmark"/></returns>
 public Bookmark GetMyBookmark()
-Ö
+‚Ä¶
 
 Optional:
 /// <returns><see cref="System.String"/></returns>
 public string MakeString()
-Ö
+‚Ä¶
 
 
 /// <returns><see cref="System.Int32"/></returns>
 public int GetInt32()
-Ö
+‚Ä¶
 ```
 
 ####For return types of Task or Task <T>:
@@ -444,7 +444,7 @@ If your method returns Task<T> use this return statement pattern: A Task returni
 public Task<ReadOnlyObservableCollection<Bookmark>> QueryBookmarks()
 ```
 
-Note: For generic return types that use <> (ìless than ñ greater than angle bracketsî) consider using {} (ìcurly bracketsî) instead. For example: Instead of
+Note: For generic return types that use <> (‚Äúless than ‚Äì greater than angle brackets‚Äù) consider using {} (‚Äúcurly brackets‚Äù) instead. For example: Instead of
 
 ```c#
 /// <returns>Task<IEnumerable<Geometry>></returns>
@@ -501,7 +501,7 @@ You can also run the spell checker from the Visual Studio Tools menu.
 
 ![Spell_Checker.png](../images/APIRefGuide/Spell_Checker.png "Quick Reference Guide -  Spell Checker")
  
-Use the ìEdit Documentationî Document! X Visual Studio extension to preview how your documentation will look on the output. Select the source file in the Solution Explorer, right click and select ìEdit Documentationî from the context menu. A Documentation view of the source file will open in the Visual Studio. __You can also use the Edit Documentation view to add and update comment content__ if you prefer the WYSIWYG style of editing.
+Use the ‚ÄúEdit Documentation‚Äù Document! X Visual Studio extension to preview how your documentation will look on the output. Select the source file in the Solution Explorer, right click and select ‚ÄúEdit Documentation‚Äù from the context menu. A Documentation view of the source file will open in the Visual Studio. __You can also use the Edit Documentation view to add and update comment content__ if you prefer the WYSIWYG style of editing.
 
 ![Edit_documentation.png](../images/APIRefGuide/Edit_documentation.png "Quick Reference Guide -  Edit Documentation")
 
@@ -534,18 +534,18 @@ Currently, no Assembly description is needed.
 **Step 2**: In your assembly folder, you will notice text files that correspond to each namespace in that assembly. Open these namespace text files and replace the TODO line with the namespace description. Use this format for describing the namespace:
 
 ```c#
-The <namespace-goes-here> contains ÖÖ
-The <namespace-goes-here> provides ÖÖ
-The <namespace-goes-here> supports ÖÖ
+The <namespace-goes-here> contains ‚Ä¶‚Ä¶
+The <namespace-goes-here> provides ‚Ä¶‚Ä¶
+The <namespace-goes-here> supports ‚Ä¶‚Ä¶
 ```
 
 For namespaces in your API that will become Internal (post Beta) please include the following namespace description in your namespace text file:
 
-ìThis namespace contains classes and configuration types that are reserved for esri internal use onlyî
+‚ÄúThis namespace contains classes and configuration types that are reserved for esri internal use only‚Äù
 
-__Note:__ If you do not find your assemblyís folder or a specific namespace in your assembly, please create the folder for the assembly and\or the text file for the namespace in the assembly.
+__Note:__ If you do not find your assembly‚Äôs folder or a specific namespace in your assembly, please create the folder for the assembly and\or the text file for the namespace in the assembly.
 
-**Step 3**: Create a Change Request in the SharedArcGIS\SDK of starteam and assign it to a SDK team member ñ Uma Harano or Wolfgang Kaiser.
+**Step 3**: Create a Change Request in the SharedArcGIS\SDK of starteam and assign it to a SDK team member ‚Äì Uma Harano or Wolfgang Kaiser.
 
 ###Excluding Types and Members from the API Reference
 
@@ -555,9 +555,9 @@ To exclude a type and/or member from the generated API Reference or to suppress 
 
 ####Shared Internals
 
-ìInternalî ArcGIS Pro managed code that is __scoped public__ (to enable access by other internal ESRI teams) __but__ is for internal ESRI use is referred to as ìShared Internalsî. Shared Internal code is declared within an ìInternalî namespace that follows the naming convention ìArcGIS.Desktop.Internal.XXXXî. 
+‚ÄúInternal‚Äù ArcGIS Pro managed code that is __scoped public__ (to enable access by other internal ESRI teams) __but__ is for internal ESRI use is referred to as ‚ÄúShared Internals‚Äù. Shared Internal code is declared within an ‚ÄúInternal‚Äù namespace that follows the naming convention ‚ÄúArcGIS.Desktop.Internal.XXXX‚Äù. 
 
-Shared internals use a standard triple-slash class (or interface) header (refer to the __Appendix, Shared Internals__ section and the __Step by Step Guide, Step 6__, for more details). In the example below, the public and protected class members on the shared internal class have been tagged with an __ì<exclude>î__ comment to suppress XML compiler warnings.
+Shared internals use a standard triple-slash class (or interface) header (refer to the __Appendix, Shared Internals__ section and the __Step by Step Guide, Step 6__, for more details). In the example below, the public and protected class members on the shared internal class have been tagged with an __‚Äú<exclude>‚Äù__ comment to suppress XML compiler warnings.
 
 ```c#
 ///<summary>This namespace contains classes and 
@@ -587,7 +587,7 @@ namespace ArcGIS.Desktop.Internal.NotSupportedNamespace {
 
 ###Protected Members in a Public Sealed class
 
-Normally, protected members MUST be triple-slashed. However, in the case of a protected method in a public class that has been marked as ìsealedî, protected members must be excluded. They are not visible in the public API.
+Normally, protected members MUST be triple-slashed. However, in the case of a protected method in a public class that has been marked as ‚Äúsealed‚Äù, protected members must be excluded. They are not visible in the public API.
 
 To determine if you are dealing with a protected member in a public sealed class check the following:
 
@@ -598,7 +598,7 @@ public sealed class ExamplePublicSealedClass __Yes__
 public class ExamplePublicClass __No__
 ```
 
-If this is a public sealed class ñ use an exclude comment on the protected members
+If this is a public sealed class ‚Äì use an exclude comment on the protected members
 
 ```c#
 /// <summary>
@@ -649,7 +649,7 @@ If this is a public class but it is not sealed - the protected members are comme
     }
 ```
 
-Note: For details on how to suppress the XML compiler warnings for undocumented public and protected types without having to tag each occurrence with an ì<exclude>î tag please refer to __Suppressing Compiler Warnings for XML Comments.__
+Note: For details on how to suppress the XML compiler warnings for undocumented public and protected types without having to tag each occurrence with an ‚Äú<exclude>‚Äù tag please refer to __Suppressing Compiler Warnings for XML Comments.__
 
 
 ##API Documentation Reference
@@ -672,7 +672,7 @@ By default it has a naming convention of AssemblyName.__XML__ (e.g. ArcGIS.Deskt
 
    * A pass to generate HTML for web deployment
 
-   * A pass to generate XHTML compliant content which is incorporated into Visual Studio 2010+ ì.mshcî formatted help content. (Note: To be determined if we support .mshc format for Pro App)
+   * A pass to generate XHTML compliant content which is incorporated into Visual Studio 2010+ ‚Äú.mshc‚Äù formatted help content. (Note: To be determined if we support .mshc format for Pro App)
 
 ###What Must Be Commented?
 
@@ -732,7 +732,7 @@ In order of priority, public class declarations __are to be commented first__. P
 
    * Any types or members __not__ in the above listed assemblies (public, internal, private, or otherwise).
    * Any internal or private types in any of the managed code assemblies (with the exception of shared internals).
-   * Any public, protected, internal, or private members within any internal or private types in any of the assemblies (for example, a class marked as ìinternalî that exposes a public method does not need that public method commented).
+   * Any public, protected, internal, or private members within any internal or private types in any of the assemblies (for example, a class marked as ‚Äúinternal‚Äù that exposes a public method does not need that public method commented).
 
 ###XML Code Comment Compiler Warnings in Visual Studio
 
@@ -740,7 +740,7 @@ The following compiler warnings are currently checked in the build.
 
 1570,1572,1573,1574,1584,1587,1591
 
-Refer to [SDK Gallery](http://sdkgallery) and the link  [__ìAPI Reference Build Warnings__î](http://testbuild:82/XMLWarnings.php?) to check your respective XML compiler warnings from the build:
+Refer to [SDK Gallery](http://sdkgallery) and the link  [__‚ÄúAPI Reference Build Warnings__‚Äù](http://testbuild:82/XMLWarnings.php?) to check your respective XML compiler warnings from the build:
 
 ![SDKGallery.png](../images/APIRefGuide/SDKGallery.png "API Documentation reference -  SDK Gallery") 
  
@@ -748,17 +748,17 @@ The intention is that SDK Leads and other authors will make a complete pass over
  
 They compiler warnings are described in detail below:
 
-__1591 ñ Missing XML comment for publicly visible type or member ëtype_nameí or ëtype_name.member_nameí (depending on what is missing a comment)__
+__1591 ‚Äì Missing XML comment for publicly visible type or member ‚Äòtype_name‚Äô or ‚Äòtype_name.member_name‚Äô (depending on what is missing a comment)__
 
-1591 is the most common occurrence. It is raised for every public and protected type and for every public or protected member that is missing an XML comment. Note that the warning always states ìpublicly visibleî regardless of whether the comment is missing from a public or a protected type or member. The warning message does not differentiate.
+1591 is the most common occurrence. It is raised for every public and protected type and for every public or protected member that is missing an XML comment. Note that the warning always states ‚Äúpublicly visible‚Äù regardless of whether the comment is missing from a public or a protected type or member. The warning message does not differentiate.
 
-__1570 ñ XML comment on ëtype_nameí or ëtype_name.memberí has badly formed XML -- <the actual error description is here> - for example, 'End tag 'member' does not match the start tag 'summary'__ (Note that this compiler warning has ëbadlyí formed English ;-)
+__1570 ‚Äì XML comment on ‚Äòtype_name‚Äô or ‚Äòtype_name.member‚Äô has badly formed XML -- <the actual error description is here> - for example, 'End tag 'member' does not match the start tag 'summary'__ (Note that this compiler warning has ‚Äòbadly‚Äô formed English ;-)
 
-1570 is probably the second most common warning. It is raised if the XML comment you have authored has an XML error in it (for example you are missing a closing tag like ì</summary>î, or ì</remarks>î). It is an indicator that the XML in the referenced comment is not well formed. That means that ìthatî comment will NOT make its way into the output Assembly.XML file and so will be ~missing~ in the output documentation.
+1570 is probably the second most common warning. It is raised if the XML comment you have authored has an XML error in it (for example you are missing a closing tag like ‚Äú</summary>‚Äù, or ‚Äú</remarks>‚Äù). It is an indicator that the XML in the referenced comment is not well formed. That means that ‚Äúthat‚Äù comment will NOT make its way into the output Assembly.XML file and so will be ~missing~ in the output documentation.
 
-__1572- XML comment on ëtype_name.memberí has a param tag for ëparam_nameí, but there is no parameter by that name__ ñ and ñ
+__1572- XML comment on ‚Äòtype_name.member‚Äô has a param tag for ‚Äòparam_name‚Äô, but there is no parameter by that name__ ‚Äì and ‚Äì
 
-__1573 ñ Parameter ëparam_nameí has no matching param tag in the XML Comment for ëtype_name.member_name(param_type, param_type2, ..)í (but other parameters do)__
+__1573 ‚Äì Parameter ‚Äòparam_name‚Äô has no matching param tag in the XML Comment for ‚Äòtype_name.member_name(param_type, param_type2, ..)‚Äô (but other parameters do)__
 
 These two warnings are associated with the XML comments for the individual parameters of methods. If the name you provide for a parameter tag does NOT match the name of the parameter variable it documents 1572 is raised. If, however, a parameter has been added to a method that is NOT documented then 1573 is raised. The most common scenarios are:
 
@@ -779,9 +779,9 @@ namespace ArcGIS.Desktop.__Internal__.XXXXX
   //
   //disable comment warnings
   #pragma warning disable 1591
-   Ö. CODE HERE Ö
+   ‚Ä¶. CODE HERE ‚Ä¶
   //Be sure to turn compiler warnings back on when the namespace
-  //scope endsÖ
+  //scope ends‚Ä¶
   //
   //restore comment warnings
   #pragma warning restore 1591
@@ -797,9 +797,9 @@ Here is a screenshot of the Table of Contents structure in a .chm that Document!
 
 ![Document_Example_Assembly.png](../images/APIRefGuide/Document_Example_Assembly.png "API Documentation reference -  Document Example Assembly") 
 
-In the Table of Contents will be an Overview page (hand authored) and a ìNamespacesî parent folder. Within the ìNamespacesî folder are child folders, one per Namespace. 
+In the Table of Contents will be an Overview page (hand authored) and a ‚ÄúNamespaces‚Äù parent folder. Within the ‚ÄúNamespaces‚Äù folder are child folders, one per Namespace. 
 
-Each Namespace folder is organized similarly. There can be up to 5 child folders generated, one per type, ìClassesî, ìEnumerationsî, ìStructuresî, ìInterfacesî, and ìDelegatesî (not shown) in the assembly XML (from which they were generated). In other words, if an assembly has classes then there will be a ìClassesî folder. If an assembly has enums then there will be an ìEnumerationsî folder and so on.
+Each Namespace folder is organized similarly. There can be up to 5 child folders generated, one per type, ‚ÄúClasses‚Äù, ‚ÄúEnumerations‚Äù, ‚ÄúStructures‚Äù, ‚ÄúInterfaces‚Äù, and ‚ÄúDelegates‚Äù (not shown) in the assembly XML (from which they were generated). In other words, if an assembly has classes then there will be a ‚ÄúClasses‚Äù folder. If an assembly has enums then there will be an ‚ÄúEnumerations‚Äù folder and so on.
 
 The Classes folder hierarchy is described below. The Structures, Interfaces, Enumerations, and Delegates folders are similar.
 
@@ -812,7 +812,7 @@ Within the Classes folder is the following content:
 
 ####Overview Page
 
-The Overview page is created from the type declaration comments. Whatever XML code comments the author adds to the comment block for the type declaration are output into each typeís Overview page. 
+The Overview page is created from the type declaration comments. Whatever XML code comments the author adds to the comment block for the type declaration are output into each type‚Äôs Overview page. 
 
 ![Code_comment_Examples.png](../images/APIRefGuide/Code_comment_Examples.png "API Documentation reference -  Overview page") 
 
@@ -829,7 +829,7 @@ An overview page is always generated (whether there are comments on the class de
 
 ![Example_Class_class.png](../images/APIRefGuide/Example_Class_class.png "API Documentation reference -  Example Class code") 
  
-Document! X adds the syntax section along with the Inheritance Hierarchy, Requirements, and See Also sections. These sections it generates from reflection on the assembly along with parsing the assembly ì.XMLî file.
+Document! X adds the syntax section along with the Inheritance Hierarchy, Requirements, and See Also sections. These sections it generates from reflection on the assembly along with parsing the assembly ‚Äú.XML‚Äù file.
 
  
 ####Members Page
@@ -864,13 +864,13 @@ This process assumes you are using Visual Studio 2012 to do the code commenting 
 You must complete the following steps prior to documenting (refer to the Quick Guide section):
 
    * Open Star Team
-   * Create working folders for ìArcGIS\SharedArcGIS\SDKî (and sub-folders). Find folder SDK in StarTeam. Right-click and select ìCreate Working Foldersî. Note: Ensure you have the folder mapped to the correct drive (e.g. C:\, D:\, etc.). Right-Click, select Properties and check the Working folder path.
+   * Create working folders for ‚ÄúArcGIS\SharedArcGIS\SDK‚Äù (and sub-folders). Find folder SDK in StarTeam. Right-click and select ‚ÄúCreate Working Folders‚Äù. Note: Ensure you have the folder mapped to the correct drive (e.g. C:\, D:\, etc.). Right-Click, select Properties and check the Working folder path.
    * Checkout your respective ArcGIS\ArcGISDesktop\ArcGISxxxx (e.g. ArcGISMapping, ArcGISCatalog, etc.), depending on which sub-folder pertains to your content.
-   * Run GetBuildRelease script from SharedArcGIS\Build\GetBuildScripts (this ensures your build is in-sync with the code you just checked-out ñ assuming you checked out the latest configuration)
+   * Run GetBuildRelease script from SharedArcGIS\Build\GetBuildScripts (this ensures your build is in-sync with the code you just checked-out ‚Äì assuming you checked out the latest configuration)
 
 ###**Step1:** Open the Visual Studio Solution File for Your Respective Module
 
-Within the \ArcGIS\ArcGISDesktop hierarchy, navigate to the location of your respective solution file that contains the managed code you will be commenting. Double-click on the ì.slnî solution file to open it. Make sure the Solution Explorer pane is displayed within Visual Studio. If you do not have a side pane (like ArcGIS Pro Dock Panes) entitled "Solution Explorer" then go to the View->Solution Explorer menu option (or Ctrl+W, S key combination) to display it.
+Within the \ArcGIS\ArcGISDesktop hierarchy, navigate to the location of your respective solution file that contains the managed code you will be commenting. Double-click on the ‚Äú.sln‚Äù solution file to open it. Make sure the Solution Explorer pane is displayed within Visual Studio. If you do not have a side pane (like ArcGIS Pro Dock Panes) entitled "Solution Explorer" then go to the View->Solution Explorer menu option (or Ctrl+W, S key combination) to display it.
 
 ![Solution_Explorer.png](../images/APIRefGuide/Solution_Explorer.png "API Documentation reference - Solution Explorer") 
  
@@ -888,13 +888,13 @@ The Find Results window will list all found occurrences. Double click each entry
 
 ![Find_resultsWindow.png](../images/APIRefGuide/Find_resultsWindow.png "API Documentation reference - Find Results")
  
-Change the ìFind What:î parameter on the Find In Files dialog and repeat the search as needed (e.g. using public partial class, public static class, public enum, etc.).
+Change the ‚ÄúFind What:‚Äù parameter on the Find In Files dialog and repeat the search as needed (e.g. using public partial class, public static class, public enum, etc.).
 
 ###**Step 3:** Add or Update the Type Comment Headers
 
 If a class, interface, struct, or enum declaration has __no__ header then add one by typing three successive forward-slash characters (i.e. "///"). Hit <Enter> after the last forward-slash. Visual Studio will automatically add an empty <summary> tag.  
 
-Next, add a <remarks> tag. Hit <Enter> after the </summary> tag to add a new comment line. Visual Stiudio will automatically add a new ì///î comment. 
+Next, add a <remarks> tag. Hit <Enter> after the </summary> tag to add a new comment line. Visual Stiudio will automatically add a new ‚Äú///‚Äù comment. 
 
 ```C#
     /// <summary>
@@ -910,7 +910,7 @@ Update the <summary> tag with one or two lines describing the purpose of the typ
     /// </summary>
     public class ExampleClass {
 ```
-Type in the xml element ì<remarks>î. Visual Studio will auto-complete the ì<remarks>î tag with a closing ì</remarks>î (Visual Studio automatically closes all XML comment tags inside a triple-slash code comment block). This is the basic triple-slash, ì///î, type header
+Type in the xml element ‚Äú<remarks>‚Äù. Visual Studio will auto-complete the ‚Äú<remarks>‚Äù tag with a closing ‚Äú</remarks>‚Äù (Visual Studio automatically closes all XML comment tags inside a triple-slash code comment block). This is the basic triple-slash, ‚Äú///‚Äù, type header
 
 ```C#
      /// <summary>
@@ -922,7 +922,7 @@ Type in the xml element ì<remarks>î. Visual Studio will auto-complete the ì<rema
     public class ExampleClass {
 
 ```
-Update the <remarks></remarks> tag. Add content describing, in more detail, how the type should be used. You may also include example usage (note: the Appendix describes how to do more advanced content formatting and structuring as well as adding code examples into your ì///î comments).
+Update the <remarks></remarks> tag. Add content describing, in more detail, how the type should be used. You may also include example usage (note: the Appendix describes how to do more advanced content formatting and structuring as well as adding code examples into your ‚Äú///‚Äù comments).
 
 Authors can also use basic HTML tagging to do formatting within the summary and remarks such as <b></b> for bold, <i></i> for italics, and so forth. That will suffice for most of the comment content. The Appendix has more advanced examples on how to make bullet lists, numbered lists, tables, links, bolded headings, code blocks and so forth. The <para></para> is the most useful tag for blocking out large remarks text into individual paragraphs. It is the preferred tag to use of the line break <br/> tag.
 
@@ -953,7 +953,7 @@ Particular care has to be taken when adding in reserved characters to your comme
 
 ###Using the Document! X Edit Documentation View
 
-If you have Document! X installed, you can use the Document! X Visual Studio extension to edit code comments. Right Click on the source file being editing and select ìEdit Documentationî. Document! X will open a documentation window showing the HTML output page it will generate for your comments. Any edits you make on this page (e.g. to the summary or remarks) will be automatically copied back to the XML code comments.
+If you have Document! X installed, you can use the Document! X Visual Studio extension to edit code comments. Right Click on the source file being editing and select ‚ÄúEdit Documentation‚Äù. Document! X will open a documentation window showing the HTML output page it will generate for your comments. Any edits you make on this page (e.g. to the summary or remarks) will be automatically copied back to the XML code comments.
 
 ![Edit_documentation.png](../images/APIRefGuide/Edit_documentation.png "API Documentation reference - BookmarkCS") 
  
@@ -982,7 +982,7 @@ Add a summary to each field or enum value:
 
 ![Public_Fields](../images/APIRefGuide/Public _fields.png "API Documentation reference - Public Fields") 
 
-An example of an enum. Start the summary with ìSpecifiesÖî.
+An example of an enum. Start the summary with ‚ÄúSpecifies‚Ä¶‚Äù.
 
 ```C#
 /// <summary>
@@ -1009,7 +1009,7 @@ If you take the time to document each enum, Document! X will generate a nice tab
 
 ####Properties
 
-Provide a summary tag for properties. If the Property is a __ìgetterî__, start the summary with the phrase _ìGets theÖî_. If the Property is a __ìsetterî__, start the summary with the phrase ìSets theÖî. If the Property is both a ìgetterî __and__ ìsetterî, start the summary with the phrase ìGets or Sets theÖî.
+Provide a summary tag for properties. If the Property is a __‚Äúgetter‚Äù__, start the summary with the phrase _‚ÄúGets the‚Ä¶‚Äù_. If the Property is a __‚Äúsetter‚Äù__, start the summary with the phrase ‚ÄúSets the‚Ä¶‚Äù. If the Property is both a ‚Äúgetter‚Äù __and__ ‚Äúsetter‚Äù, start the summary with the phrase ‚ÄúGets or Sets the‚Ä¶‚Äù.
 
 ```C#
 /// <summary>
@@ -1062,22 +1062,22 @@ public Task MoveBookmark(Bookmark bookmark, int newIndex)
 public Task<ReadOnlyObservableCollection<Bookmark>> QueryBookmarks()
 ```
 
-Note: For generic return types that use <> (ìless than ñ greater than angle bracketsî) consider using {} (ìcurly bracketsî) instead. For example: Instead of writing this
+Note: For generic return types that use <> (‚Äúless than ‚Äì greater than angle brackets‚Äù) consider using {} (‚Äúcurly brackets‚Äù) instead. For example: Instead of writing this
 
 ```C#
 /// <returns>Task<IEnumerable<Geometry>></returns>
 ```
-Consider writing this (note the use of {}ís)
+Consider writing this (note the use of {}‚Äôs)
 
 ```C#
 /// <returns>Task{IEnumerable{Geometry}}</returns>
 ```
 
-This is because ì<î and ì>î are xml reserved characters and can cause problems when included within the text of a triple-slash comment.
+This is because ‚Äú<‚Äù and ‚Äú>‚Äù are xml reserved characters and can cause problems when included within the text of a triple-slash comment.
 
 ####Events
 
-Similar to Properties and Fields, add a summary.  Events are listed in their own table at the bottom of the list of members on the class ìMembersî page. __Begin Event summaries with ìOccurs whenÖî.__
+Similar to Properties and Fields, add a summary.  Events are listed in their own table at the bottom of the list of members on the class ‚ÄúMembers‚Äù page. __Begin Event summaries with ‚ÄúOccurs when‚Ä¶‚Äù.__
 
 ![Property_Changed.png](../images/APIRefGuide/Property_Changed.png "API Documentation reference - Events")  
 
@@ -1109,11 +1109,11 @@ You can also run the spell checker from the Visual Studio Tools menu.
 
 ![Spell_Checker.png](../images/APIRefGuide/Spell_Checker.png "API Documentation reference - VS Spell checker")
 
-Use the ìEdit Documentationî Document! X Visual Studio extension to preview how your documentation will look on the output and to make changes to page content. You may also use the Edit Documentation view as a WYSIWYG editor to update summary and remarks comments.
+Use the ‚ÄúEdit Documentation‚Äù Document! X Visual Studio extension to preview how your documentation will look on the output and to make changes to page content. You may also use the Edit Documentation view as a WYSIWYG editor to update summary and remarks comments.
 
 ###**Step 6:** Document all shared internals
 
-For ArcGIS.Desktop.InternalÖ namespaces, add this comment above the namespace declaration:
+For ArcGIS.Desktop.Internal‚Ä¶ namespaces, add this comment above the namespace declaration:
 
 ```C#
 ///<summary>This namespace contains classes and 
@@ -1122,7 +1122,7 @@ For ArcGIS.Desktop.InternalÖ namespaces, add this comment above the namespace de
 namespace ArcGIS.Desktop.Internal.XXXX {
 ```
 
-For shared internal classes (within ArcGIS.Desktop.InternalÖ namespaces), add this comment above the class declaration:
+For shared internal classes (within ArcGIS.Desktop.Internal‚Ä¶ namespaces), add this comment above the class declaration:
 
 ```C#
 /// <summary>This class is not for public use and is used internally by the system to 
@@ -1131,7 +1131,7 @@ For shared internal classes (within ArcGIS.Desktop.InternalÖ namespaces), add th
 public sealed partial class ASharedInternalClass {
 ```
 
-For shared internal interfaces (within ArcGIS.Desktop.InternalÖ namespaces), add this comment above the interface declaration:
+For shared internal interfaces (within ArcGIS.Desktop.Internal‚Ä¶ namespaces), add this comment above the interface declaration:
 
 ```C#
 /// <summary>This interface is not for public use and is used internally by the system to 
@@ -1284,13 +1284,13 @@ Results in a table that looks like this:
 
 ###Shared Internals
 
-These are comments for namespaces, classes, and, interfaces that are scoped public but are exposed in the API strictly for use by other esri modules. Thus, they are not supported for 3rd party developer use. We refer to them as ìshared internalî even though there is no such modifier in the CSharp language.
+These are comments for namespaces, classes, and, interfaces that are scoped public but are exposed in the API strictly for use by other esri modules. Thus, they are not supported for 3rd party developer use. We refer to them as ‚Äúshared internal‚Äù even though there is no such modifier in the CSharp language.
 
 These headers should be used verbatim. You can simply copy and paste.
 
 ####Shared Internal Namespace
 
-For ArcGIS.Desktop.InternalÖ namespaces, add this comment above the namespace declaration:
+For ArcGIS.Desktop.Internal‚Ä¶ namespaces, add this comment above the namespace declaration:
 
 ```C#
 ///<summary>This namespace contains classes and 
@@ -1300,7 +1300,7 @@ namespace ArcGIS.Desktop.Internal.XXXX {
 ```
 
 ####Shared Internal Class
-For shared internal classes (within ArcGIS.Desktop.InternalÖ namespaces), add this comment above the class declaration:
+For shared internal classes (within ArcGIS.Desktop.Internal‚Ä¶ namespaces), add this comment above the class declaration:
 
 ```C#
 /// <summary>This class is not for public use and is used internally by the system to 
@@ -1311,7 +1311,7 @@ public sealed partial class ASharedInternalClass {
 
 ####Shared Internal Interface
 
-For shared internal interfaces (within ArcGIS.Desktop.InternalÖ namespaces), add this comment above the interface declaration:
+For shared internal interfaces (within ArcGIS.Desktop.Internal‚Ä¶ namespaces), add this comment above the interface declaration:
 
 ```C#
 /// <summary>This interface is not for public use and is used internally by the system to 
@@ -1347,7 +1347,7 @@ Use an exclude comment on all shared internal public and protected members:
 
 ####1. Links to Other Classes and Types Within the Same Assembly
 
-Links to other classes can use either a <see cref="link to Namespace+class here"/> tag (Note: Document! X can also use a special "%"link goes here"%" double percent sign syntax. However use of the <see cref=îî/> is preferred as use of the %%ís creates a dependency on Document! X as the comment generation tool). The link must include the fully qualified class or type name and the class or type must be in the same assembly as the referencing class or type using the <see cref/> tag.
+Links to other classes can use either a <see cref="link to Namespace+class here"/> tag (Note: Document! X can also use a special "%"link goes here"%" double percent sign syntax. However use of the <see cref=‚Äù‚Äù/> is preferred as use of the %%‚Äôs creates a dependency on Document! X as the comment generation tool). The link must include the fully qualified class or type name and the class or type must be in the same assembly as the referencing class or type using the <see cref/> tag.
 
 For example:
 
@@ -1380,10 +1380,10 @@ Note: try to avoid using href style links as they launch the user off our docume
 The key when adding links is ensuring that the links are not broken when the generated HTML pages are incorporated into the various Reference API help products. All local images such as screenshots, diagrams, icons, and bitmaps that you want to reference in the code comments must be copied to the __\ArcGIS\SharedArcGIS\SDK\Images__ folder and checked in to Star Team. Linking to external image content is a 3 step process:
 
   **Step 1:** Copy the image to the __\ArcGIS\SharedArcGIS\SDK\Images__ folder. This folder will have been added into the source code folder structure within Star Team.
-  **Step 2:** Add the image link into the source code comment block (either within the summary or remarks section) using an HTML <img> tag. Given an image named ìscreenshot1.pngî, use this path exactly in the src attribute: <img src=îimages/screenshot1.pngî alt=îTooltip or Alternate text hereî/>. All links to image content must use a URI path component of src=îimages/<your image name + suffix here>î. This path is case sensitive and the slash needs to be a forward slash. Any images that do not follow this convention will end up as a broken link on the output HTML. 
+  **Step 2:** Add the image link into the source code comment block (either within the summary or remarks section) using an HTML <img> tag. Given an image named ‚Äúscreenshot1.png‚Äù, use this path exactly in the src attribute: <img src=‚Äùimages/screenshot1.png‚Äù alt=‚ÄùTooltip or Alternate text here‚Äù/>. All links to image content must use a URI path component of src=‚Äùimages/<your image name + suffix here>‚Äù. This path is case sensitive and the slash needs to be a forward slash. Any images that do not follow this convention will end up as a broken link on the output HTML. 
   **Step 3:** Check in to Star Team the image added to the \ArcGIS\SharedArcGIS\SDK\Images folder.
 
-Note: The image path component must be ìimages/....î exactly or the link will be broken in the output HTML.
+Note: The image path component must be ‚Äúimages/....‚Äù exactly or the link will be broken in the output HTML.
 
 Other guidelines for image content:
 
@@ -1393,9 +1393,9 @@ Other guidelines for image content:
 
 ####3. Links to Source Code Content, DAML files and XML
 
-Authors can add code snippets and/or links to external source code content to an <example> section within a triple-slash code comment block. Code examples will be positioned by Document! X at the bottom of each page underneath ìRemarksî within a section titled ìExampleî. Document! X colorizes code examples to aid in visual interpretation of code sample syntax (e.g. use of green for comments, blue for keywords, black for code, etc.).
+Authors can add code snippets and/or links to external source code content to an <example> section within a triple-slash code comment block. Code examples will be positioned by Document! X at the bottom of each page underneath ‚ÄúRemarks‚Äù within a section titled ‚ÄúExample‚Äù. Document! X colorizes code examples to aid in visual interpretation of code sample syntax (e.g. use of green for comments, blue for keywords, black for code, etc.).
 
-Source code example files that will be used as examples have to be added to your teamís module __\ArcGIS\ArcGISDesktop\SDK\Examples__ subfolder and checked in to Star Team. There should be a corresponding subfolder within ìExamplesî for each module:
+Source code example files that will be used as examples have to be added to your team‚Äôs module __\ArcGIS\ArcGISDesktop\SDK\Examples__ subfolder and checked in to Star Team. There should be a corresponding subfolder within ‚ÄúExamples‚Äù for each module:
 
   ArcGIS.Core.Geometry
   ArcGIS.Desktop.Analyst3D
@@ -1405,7 +1405,7 @@ Source code example files that will be used as examples have to be added to your
 
   Etc.
 
-Here, for example, is the subfolder for the Core.Geometry API reference code examples and the source code example file ìGeometryCodeExamples.csî  has been added to StarTeam.
+Here, for example, is the subfolder for the Core.Geometry API reference code examples and the source code example file ‚ÄúGeometryCodeExamples.cs‚Äù  has been added to StarTeam.
 
 
 ![GeometryCodeExamples.png](../images/APIRefGuide/GeometryCodeExamples.png "API Documentation reference -Geometry Code Excamples")
@@ -1418,9 +1418,9 @@ The code tag has three important attributes:
    * A region attribute that correlates to a #region #endregion block in your source code
    * A lang attribute that will provide correct colorization of the example code
 
-<code></code> tags must be nested within a parent <example></example> tag to ensure correct colorization and placement of the code sample within the pagesí examples sections. 
+<code></code> tags must be nested within a parent <example></example> tag to ensure correct colorization and placement of the code sample within the pages‚Äô examples sections. 
 
-Here is an example within the Core.Geometry API, EnvelopeBuilder.cs file triple-slash that embeds a code example from the ìGeometryCodeExamples.csî. Note that the code tag references a region named ìExample1î. It is assumed that #region Example1 exists in the referenced source file (your regions can be called any name of your choosing).
+Here is an example within the Core.Geometry API, EnvelopeBuilder.cs file triple-slash that embeds a code example from the ‚ÄúGeometryCodeExamples.cs‚Äù. Note that the code tag references a region named ‚ÄúExample1‚Äù. It is assumed that #region Example1 exists in the referenced source file (your regions can be called any name of your choosing).
 
 ```C#
     /// <summary>
@@ -1439,9 +1439,9 @@ Here is an example within the Core.Geometry API, EnvelopeBuilder.cs file triple-
       : this()
 ```
 Some things to note in the example:
-   1. The path to the source file must be "..\..\ArcGIS\SharedArcGIS\SDK\Examples\YOUR-SUBFOLDER-NAME\YOUR-SOURCE-FILEName.csî exactly. This specific path may or may not exist on your machine. That doesnít matter. The build process to generate the output HTML for the reference API on the SDK build machines requires this path exactly whether the link to your external source code file can be resolved on your own local desktop or not.
+   1. The path to the source file must be "..\..\ArcGIS\SharedArcGIS\SDK\Examples\YOUR-SUBFOLDER-NAME\YOUR-SOURCE-FILEName.cs‚Äù exactly. This specific path may or may not exist on your machine. That doesn‚Äôt matter. The build process to generate the output HTML for the reference API on the SDK build machines requires this path exactly whether the link to your external source code file can be resolved on your own local desktop or not.
    2. If you are using a region in your code file, specify the region name in the region attribute of your code tag.
-   3. Specify the language as ìCSî,îVBî, or ìXMLî to get the correct colorization.
+   3. Specify the language as ‚ÄúCS‚Äù,‚ÄùVB‚Äù, or ‚ÄúXML‚Äù to get the correct colorization.
 
 The code example file, GeometryCodeExamples.cs, looks like this:
 
@@ -1473,7 +1473,7 @@ namespace ForGeometryAPI {
     }
 }
 ```
-**_Only the content within ìregion Example1î (highlighted) will be included in the API Reference output._**
+**_Only the content within ‚Äúregion Example1‚Äù (highlighted) will be included in the API Reference output._**
 
 #####Build
 
@@ -1483,7 +1483,7 @@ Your code example files checked in to StarTeam are built everytime the ArcGIS Pr
 
 The direct link is: [Code Examples](http://sdkgallery/BuildErrors/1-1/APICodeExamples.html)
 
-Build errors in code examples should be treated the same as a breaking error in a unit test and should be fixed immediately. Note: The API Reference guide will still build itís just that your included example will be showing broken code.
+Build errors in code examples should be treated the same as a breaking error in a unit test and should be fixed immediately. Note: The API Reference guide will still build it‚Äôs just that your included example will be showing broken code.
 
 #####Summary
 
@@ -1493,14 +1493,14 @@ It is a 5 step process:
 
    **Step 2:** Add an <example></example> tag directly underneath the <remarks></remarks> section within the triple-slash comment block. The example tag must be added after the remarks or it will not be shown.
 
-   **Step 3:** Add the \<code\>\</code\> tag to the <example> section. Given a source code file names ìexample.csî, use this path exactly within the code tagís source attribute: \<code title=îTitleî source=î..\..\ArcGIS\SharedArcGIS\SDK\Examples\<sub-folder\>\example.csî lang=îCSî/\>. As with images, there can be no deviation in this path component. It must be î..\..\ArcGIS\ SharedArcGIS \SDK\Examples\\<sub-folder>\î exactly whether the file location exists on your local harddrive or not.
+   **Step 3:** Add the \<code\>\</code\> tag to the <example> section. Given a source code file names ‚Äúexample.cs‚Äù, use this path exactly within the code tag‚Äôs source attribute: \<code title=‚ÄùTitle‚Äù source=‚Äù..\..\ArcGIS\SharedArcGIS\SDK\Examples\<sub-folder\>\example.cs‚Äù lang=‚ÄùCS‚Äù/\>. As with images, there can be no deviation in this path component. It must be ‚Äù..\..\ArcGIS\ SharedArcGIS \SDK\Examples\\<sub-folder>\‚Äù exactly whether the file location exists on your local harddrive or not.
 
-   **Step 4:** Set the ìlangî attribute to ensure proper colorization of the code. Values to use are:
+   **Step 4:** Set the ‚Äúlang‚Äù attribute to ensure proper colorization of the code. Values to use are:
 
-      * Lang=îCSî for csharp
-      * Lang=îVBî for Visual Basic
-      * Lang=îXMLî for XML or DAML.
-      * Lang=îXAMLî for WPF XAML files
+      * Lang=‚ÄùCS‚Äù for csharp
+      * Lang=‚ÄùVB‚Äù for Visual Basic
+      * Lang=‚ÄùXML‚Äù for XML or DAML.
+      * Lang=‚ÄùXAML‚Äù for WPF XAML files
 
 A complete list of all possible values can be found here: _language attribute values.Specifying a \<code\> tag without a language attribute will automatically assume C# which may not be correct. 
 
@@ -1544,7 +1544,7 @@ Code examples can be included without referencing external content by copy-pasti
       
 You must always escape the < and > characters when embedded within \<code> sections. Because Document! X uses the %...% syntax for shortcut links i.e. %Class.Member%, the literal '%' characters must also be escaped with a '/' (like so: /%) to show a percent sign in output documentation. 
 
-CDATA sections can be used in the \<code> tag to escape special characters (like '%'  or ë\<í). A CDATA section will leave HTML type refs unchanged. For example &lt; and &gt; within a CDATA section will remain as "&lt;" and "&gt;" rather than < and >.
+CDATA sections can be used in the \<code> tag to escape special characters (like '%'  or ‚Äò\<‚Äô). A CDATA section will leave HTML type refs unchanged. For example &lt; and &gt; within a CDATA section will remain as "&lt;" and "&gt;" rather than < and >.
 
 In this example, a CDATA section is used to prevent the '%' signs used in the SQL Query Clause from being interpreted as a class href:
 
@@ -1554,18 +1554,18 @@ In this example, a CDATA section is used to prevent the '%' signs used in the SQ
 ///</code>
 ```
 
-You can include code examples inside the <remarks> section but they will __not__ be colorized and will require manual formatting using HTML line breaks, ì\<br/\>î, or a \<pre\>...\</pre\> tag pair.
+You can include code examples inside the <remarks> section but they will __not__ be colorized and will require manual formatting using HTML line breaks, ‚Äú\<br/\>‚Äù, or a \<pre\>...\</pre\> tag pair.
 
  
 ###XML and DAML Code Examples
 
-__XAML__ and __DAML__ files can be added using the same techniques for DotNet source code. Either reference an external source code file (whether it be .xml, .xaml, etc.) or copy-paste xml or daml into the \<code\>\</code\> block directly (and then escape all the ë<í and ë>í characters). Change the language attribute to lang="XAML" to get the correct colorization and syntax.
+__XAML__ and __DAML__ files can be added using the same techniques for DotNet source code. Either reference an external source code file (whether it be .xml, .xaml, etc.) or copy-paste xml or daml into the \<code\>\</code\> block directly (and then escape all the ‚Äò<‚Äô and ‚Äò>‚Äô characters). Change the language attribute to lang="XAML" to get the correct colorization and syntax.
 
 ```C#
 ///<code title="Example Config.xml (DAML)" source=" ArcGISDesktop\SDK\Examples\Config.xml" lang="XAML"></code>
 ```
 
-Here is an example of XAML copied and pasted within the \<code\>\</code\> tags. Note how the ë<í and ë>í characters have been replaced by their HTML entity reference equivalents (ë&lt;í and ë&gt;í).
+Here is an example of XAML copied and pasted within the \<code\>\</code\> tags. Note how the ‚Äò<‚Äô and ‚Äò>‚Äô characters have been replaced by their HTML entity reference equivalents (‚Äò&lt;‚Äô and ‚Äò&gt;‚Äô).
 ```C#
 ///<example>
 /// <para>Example XAML</para>
@@ -1593,7 +1593,7 @@ Here is an example of XAML copied and pasted within the \<code\>\</code\> tags. 
 
 ####4. Links to Web Content
 
-Links to external web content such as other online documentation pages or reference web sites uses an HTML 1.0 \<a\>\</a\> ìanchorî tag. The anchor tag has an ìhrefî attribute that contains the URI to the linked resource. URIs should be ìhttpî or ìhttpsî only. 
+Links to external web content such as other online documentation pages or reference web sites uses an HTML 1.0 \<a\>\</a\> ‚Äúanchor‚Äù tag. The anchor tag has an ‚Äúhref‚Äù attribute that contains the URI to the linked resource. URIs should be ‚Äúhttp‚Äù or ‚Äúhttps‚Äù only. 
 
 ```C#
     ///<big><b><u>Other Resources</u></b></big>
