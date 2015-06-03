@@ -198,7 +198,7 @@ You do NOT need to comment any internal classes or methods. For details on how t
 
 ###For Classes, Structs, and Delegates :
 
-Add a summary and remarks xml code comment element. The summary is a single line. The remarks can be multiple lines using <para></para> tags for additional structuring of content. Begin the summary sentence with a verb. 
+Add a summary and remarks xml code comment element. The summary is a single line. The remarks can be multiple lines using \<para>\</para> tags for additional structuring of content. Begin the summary sentence with a verb. 
 
 For example: “Opens the, Creates the, Returns the, Responds to, Represents a, Provides access to, etc.”
 
@@ -225,11 +225,11 @@ public sealed class Bookmark : PropertyChangedBase {
 
 ```
 
-Note: For __sentence descriptions__ in the <summary></summary> or <remarks></remarks> of any entity or member refer to the **Documentation Team Guide**
+Note: For __sentence descriptions__ in the \<summary>\</summary> or \<remarks>\</remarks> of any entity or member refer to the **Documentation Team Guide**
 
 ###For Interfaces:
 
-Begin the summary for an Interface like this: Provides a mechanism for <insert-interface-description-here>
+Begin the summary for an Interface like this: Provides a mechanism for \<insert-interface-description-here>
 
 ```c#
 /// <summary>
@@ -325,11 +325,11 @@ If an event is a CompositePresentationEvent, add a summary that begins with “Occ
   }
 ```
 
-Note that the OnSubscribe and OnUnsubscribe methods are protected within a __public sealed__ class and so are __excluded__ from the public API reference with an “<exclude></exclude>” comment. Refer to the section __Excluding Types and Members from the API Reference__ section for details.
+Note that the OnSubscribe and OnUnsubscribe methods are protected within a __public sealed__ class and so are __excluded__ from the public API reference with an “\<exclude>\</exclude>” comment. Refer to the section __Excluding Types and Members from the API Reference__ section for details.
 
 ###For Methods and Constructors:
 
-Add a summary. Begin the summary with a verb. For example: Opens the, Creates the, Returns the, Responds to, Represents a, Provides access to, etc. Add a remarks as necessary (at the author’s discretion). Document all parameters and the return value. Document all exceptions that can be thrown by the method using an <exception></exception> tag for each. Add a remarks as necessary (at the author’s discretion). 
+Add a summary. Begin the summary with a verb. For example: Opens the, Creates the, Returns the, Responds to, Represents a, Provides access to, etc. Add a remarks as necessary (at the author’s discretion). Document all parameters and the return value. Document all exceptions that can be thrown by the method using an \<exception>\</exception> tag for each. Add a remarks as necessary (at the author’s discretion). 
 
 ```c#
 /// <summary>
@@ -371,7 +371,7 @@ To specify the default values for optional parameters in a method, use the follo
 ```
 ####Synchronous API Methods that must be called on a specific thread.
 
-It is common in the API for synchronous methods to throw an exception if they are called from the wrong thread. Thread affinity should be explicitly documented in the <summary></summary> section of the method header as follows:
+It is common in the API for synchronous methods to throw an exception if they are called from the wrong thread. Thread affinity should be explicitly documented in the \<summary>\</summary> section of the method header as follows:
 
 	1. If a method needs to be called on the MCT (Main CIM Thread) add the following text to the summary “This method must be called on the MCT. Use QueuedTask.Run”:
 
@@ -393,7 +393,7 @@ It is common in the API for synchronous methods to throw an exception if they ar
 
 	3.If a method can be run on any thread, no additional text is required.
 
-Be sure to add the <exception></exception> tags for the exceptions resulting from calling a synchronous method from the wrong thread.
+Be sure to add the \<exception>\</exception> tags for the exceptions resulting from calling a synchronous method from the wrong thread.
 
 ####For return types:
 
@@ -421,11 +421,11 @@ public int GetInt32()
 …
 ```
 
-####For return types of Task or Task <T>:
+####For return types of Task or Task \<T>:
 
 Per MSDN
 
-If your method returns Task use this return statement pattern: A Task that represents <MethodName>
+If your method returns Task use this return statement pattern: A Task that represents \<MethodName>
 
 ```c#
 /// <returns>
@@ -434,7 +434,7 @@ If your method returns Task use this return statement pattern: A Task that repre
 public Task MoveBookmark(Bookmark bookmark, int newIndex)
 ```
 
-If your method returns Task<T> use this return statement pattern: A Task returning a <Describe T Here>. 
+If your method returns Task\<T> use this return statement pattern: A Task returning a \<Describe T Here>. 
 
 ```c#
 /// <returns>
@@ -444,12 +444,12 @@ If your method returns Task<T> use this return statement pattern: A Task returni
 public Task<ReadOnlyObservableCollection<Bookmark>> QueryBookmarks()
 ```
 
-Note: For generic return types that use <> (“less than – greater than angle brackets”) consider using {} (“curly brackets”) instead. For example: Instead of
+Note: For generic return types that use '<>' (“less than – greater than angle brackets”) consider using {} (“curly brackets”) instead. For example: Instead of
 
 ```c#
 /// <returns>Task<IEnumerable<Geometry>></returns>
 ```
-Alternatively, consider using {} for angle brackets. For example Task<IEnumerable<Geometry>> could be Task{IEnumerable{Geometry}} (instead of Task&lt;IEnumerable&lt;Geometry&gt;&gt;)
+Alternatively, consider using {} for angle brackets. For example Task\<IEnumerable\<Geometry>> could be Task{IEnumerable{Geometry}} (instead of Task&lt;IEnumerable&lt;Geometry&gt;&gt;)
 
 ```c#
  /// <returns>Task{IEnumerable{Geometry}}</returns>
@@ -551,13 +551,13 @@ __Note:__ If you do not find your assembly’s folder or a specific namespace in y
 
 There are instances of public or protected scoped classes or members that we want to exclude from the API Reference generation and/or suppress XML Documentation compiler warnings from the build.
 
-To exclude a type and/or member from the generated API Reference or to suppress the XML compiler warnings use the following comment: ///<exclude></exclude>
+To exclude a type and/or member from the generated API Reference or to suppress the XML compiler warnings use the following comment: ///\<exclude>\</exclude>
 
 ####Shared Internals
 
 “Internal” ArcGIS Pro managed code that is __scoped public__ (to enable access by other internal ESRI teams) __but__ is for internal ESRI use is referred to as “Shared Internals”. Shared Internal code is declared within an “Internal” namespace that follows the naming convention “ArcGIS.Desktop.Internal.XXXX”. 
 
-Shared internals use a standard triple-slash class (or interface) header (refer to the __Appendix, Shared Internals__ section and the __Step by Step Guide, Step 6__, for more details). In the example below, the public and protected class members on the shared internal class have been tagged with an __“<exclude>”__ comment to suppress XML compiler warnings.
+Shared internals use a standard triple-slash class (or interface) header (refer to the __Appendix, Shared Internals__ section and the __Step by Step Guide, Step 6__, for more details). In the example below, the public and protected class members on the shared internal class have been tagged with an __“\<exclude>”__ comment to suppress XML compiler warnings.
 
 ```c#
 ///<summary>This namespace contains classes and 
@@ -752,9 +752,9 @@ __1591 – Missing XML comment for publicly visible type or member ‘type_name’ or 
 
 1591 is the most common occurrence. It is raised for every public and protected type and for every public or protected member that is missing an XML comment. Note that the warning always states “publicly visible” regardless of whether the comment is missing from a public or a protected type or member. The warning message does not differentiate.
 
-__1570 – XML comment on ‘type_name’ or ‘type_name.member’ has badly formed XML -- <the actual error description is here> - for example, 'End tag 'member' does not match the start tag 'summary'__ (Note that this compiler warning has ‘badly’ formed English ;-)
+__1570 – XML comment on ‘type_name’ or ‘type_name.member’ has badly formed XML -- \<the actual error description is here> - for example, 'End tag 'member' does not match the start tag 'summary'__ (Note that this compiler warning has ‘badly’ formed English ;-)
 
-1570 is probably the second most common warning. It is raised if the XML comment you have authored has an XML error in it (for example you are missing a closing tag like “</summary>”, or “</remarks>”). It is an indicator that the XML in the referenced comment is not well formed. That means that “that” comment will NOT make its way into the output Assembly.XML file and so will be ~missing~ in the output documentation.
+1570 is probably the second most common warning. It is raised if the XML comment you have authored has an XML error in it (for example you are missing a closing tag like “\</summary>”, or “\</remarks>”). It is an indicator that the XML in the referenced comment is not well formed. That means that “that” comment will NOT make its way into the output Assembly.XML file and so will be ~missing~ in the output documentation.
 
 __1572- XML comment on ‘type_name.member’ has a param tag for ‘param_name’, but there is no parameter by that name__ – and –
 
@@ -766,11 +766,11 @@ These two warnings are associated with the XML comments for the individual param
    * A DEV changed a parameter name since the method was commented (1572)
    * A DEV added a new parameter that has not been commented (1573).
 
-Interestingly, NO warning is raised if parameter comments are missing entirely. This must be a bug in the CSharp compiler. In other words, there must be at least one <param> tag in the code comment block for a 1573 to be raised. If the author does not comment ANY parameters then there are NO warnings.
+Interestingly, NO warning is raised if parameter comments are missing entirely. This must be a bug in the CSharp compiler. In other words, there must be at least one \<param> tag in the code comment block for a 1573 to be raised. If the author does not comment ANY parameters then there are NO warnings.
 
 ####Suppressing Compiler Warnings for XML Comments
 
-To suppress compiler warnings on shared internal code use an <exclude></exclude> tag as the triple slash comment (refer to __Excluding Types and Members from the API Reference__ for more details). To suppress the warnings for all missing XML comments for types and methods in an **_Internal_** namespace you can use the following technique: Pair a #pragma warning disable 1591 with a #pragma warning restore 1591 within the scope of each Internal namespace declaration. A namespace declaration can occur across many source files so each declaration will need to be tagged with a #pragma disable and restore pair.
+To suppress compiler warnings on shared internal code use an \<exclude>\</exclude> tag as the triple slash comment (refer to __Excluding Types and Members from the API Reference__ for more details). To suppress the warnings for all missing XML comments for types and methods in an **_Internal_** namespace you can use the following technique: Pair a #pragma warning disable 1591 with a #pragma warning restore 1591 within the scope of each Internal namespace declaration. A namespace declaration can occur across many source files so each declaration will need to be tagged with a #pragma disable and restore pair.
 
 ```C#
 namespace ArcGIS.Desktop.__Internal__.XXXXX 
@@ -892,9 +892,9 @@ Change the “Find What:” parameter on the Find In Files dialog and repeat the sea
 
 ###**Step 3:** Add or Update the Type Comment Headers
 
-If a class, interface, struct, or enum declaration has __no__ header then add one by typing three successive forward-slash characters (i.e. "///"). Hit <Enter> after the last forward-slash. Visual Studio will automatically add an empty <summary> tag.  
+If a class, interface, struct, or enum declaration has __no__ header then add one by typing three successive forward-slash characters (i.e. "///"). Hit \<Enter> after the last forward-slash. Visual Studio will automatically add an empty \<summary> tag.  
 
-Next, add a <remarks> tag. Hit <Enter> after the </summary> tag to add a new comment line. Visual Stiudio will automatically add a new “///” comment. 
+Next, add a \<remarks> tag. Hit \<Enter> after the \</summary> tag to add a new comment line. Visual Stiudio will automatically add a new “///” comment. 
 
 ```C#
     /// <summary>
@@ -902,7 +902,7 @@ Next, add a <remarks> tag. Hit <Enter> after the </summary> tag to add a new com
     /// </summary>
     public class ExampleClass {
 ```
-Update the <summary> tag with one or two lines describing the purpose of the type. __Begin the summary with a verb.__ For example: Opens the, Creates the, Returns the, Responds to, Represents a, Provides access to, etc.
+Update the \<summary> tag with one or two lines describing the purpose of the type. __Begin the summary with a verb.__ For example: Opens the, Creates the, Returns the, Responds to, Represents a, Provides access to, etc.
 
 ```C#
     /// <summary>
@@ -910,7 +910,7 @@ Update the <summary> tag with one or two lines describing the purpose of the typ
     /// </summary>
     public class ExampleClass {
 ```
-Type in the xml element “<remarks>”. Visual Studio will auto-complete the “<remarks>” tag with a closing “</remarks>” (Visual Studio automatically closes all XML comment tags inside a triple-slash code comment block). This is the basic triple-slash, “///”, type header
+Type in the xml element “\<remarks>”. Visual Studio will auto-complete the “\<remarks>” tag with a closing “\</remarks>” (Visual Studio automatically closes all XML comment tags inside a triple-slash code comment block). This is the basic triple-slash, “///”, type header
 
 ```C#
      /// <summary>
@@ -922,9 +922,9 @@ Type in the xml element “<remarks>”. Visual Studio will auto-complete the “<rema
     public class ExampleClass {
 
 ```
-Update the <remarks></remarks> tag. Add content describing, in more detail, how the type should be used. You may also include example usage (note: the Appendix describes how to do more advanced content formatting and structuring as well as adding code examples into your “///” comments).
+Update the \<remarks>\</remarks> tag. Add content describing, in more detail, how the type should be used. You may also include example usage (note: the Appendix describes how to do more advanced content formatting and structuring as well as adding code examples into your “///” comments).
 
-Authors can also use basic HTML tagging to do formatting within the summary and remarks such as <b></b> for bold, <i></i> for italics, and so forth. That will suffice for most of the comment content. The Appendix has more advanced examples on how to make bullet lists, numbered lists, tables, links, bolded headings, code blocks and so forth. The <para></para> is the most useful tag for blocking out large remarks text into individual paragraphs. It is the preferred tag to use of the line break <br/> tag.
+Authors can also use basic HTML tagging to do formatting within the summary and remarks such as \<b>\</b> for bold, \<i>\</i> for italics, and so forth. That will suffice for most of the comment content. The Appendix has more advanced examples on how to make bullet lists, numbered lists, tables, links, bolded headings, code blocks and so forth. The \<para>\</para> is the most useful tag for blocking out large remarks text into individual paragraphs. It is the preferred tag to use of the line break \<br/> tag.
 
 The following remarks section uses bold, italics, and underlines. , The para tag is used to break the remarks section into 2 distinct paragraphs:
 
@@ -949,7 +949,7 @@ This results in a Remarks that looks like:
 
 ![Remarks.png](images/APIRefGuide/Remarks.png "API Documentation reference - Remarks") 
 
-Particular care has to be taken when adding in reserved characters to your comment text like "<" and ">". The reserved characters cannot be used and an HTML type reference such as &lt; or &gt; must be used instead (refer to __Character Type Reference Chart__ for a list of type references). See the Appendix for more details.
+Particular care has to be taken when adding in reserved characters to your comment text like "\<" and ">". The reserved characters cannot be used and an HTML type reference such as &lt; or &gt; must be used instead (refer to __Character Type Reference Chart__ for a list of type references). See the Appendix for more details.
 
 ###Using the Document! X Edit Documentation View
 
@@ -1024,9 +1024,9 @@ Always provide a summary tag for methods and constructors. For methods, a remark
 
 Additionally if the constructor or method:
 
-   * Has parameters, add a <param></param> tag for each parameter.
-   * Returns a value other than void or Task, a <returns></returns> tag is required.
-   * Is a generic and takes a typedef parameter then add a <typeparam></typeparam> tag.
+   * Has parameters, add a \<param>\</param> tag for each parameter.
+   * Returns a value other than void or Task, a \<returns>\</returns> tag is required.
+   * Is a generic and takes a typedef parameter then add a \<typeparam>\</typeparam> tag.
 
 ```C#
  /// <summary>
@@ -1040,7 +1040,7 @@ Additionally if the constructor or method:
         }
 ```
 
-Note: for generic params or return types (e.g. Func\<T>), describe T.
+Note: for generic params or return types (e.g. Func\\<T>), describe T.
 
 ![Amethod method.png](images/APIRefGuide/Amethod method.png "API Documentation reference - AMethod method")  
 
@@ -1062,7 +1062,7 @@ public Task MoveBookmark(Bookmark bookmark, int newIndex)
 public Task<ReadOnlyObservableCollection<Bookmark>> QueryBookmarks()
 ```
 
-Note: For generic return types that use <> (“less than – greater than angle brackets”) consider using {} (“curly brackets”) instead. For example: Instead of writing this
+Note: For generic return types that use \<> (“less than – greater than angle brackets”) consider using {} (“curly brackets”) instead. For example: Instead of writing this
 
 ```C#
 /// <returns>Task<IEnumerable<Geometry>></returns>
@@ -1073,7 +1073,7 @@ Consider writing this (note the use of {}’s)
 /// <returns>Task{IEnumerable{Geometry}}</returns>
 ```
 
-This is because “<” and “>” are xml reserved characters and can cause problems when included within the text of a triple-slash comment.
+This is because “\<” and “>” are xml reserved characters and can cause problems when included within the text of a triple-slash comment.
 
 ####Events
 
@@ -1223,21 +1223,21 @@ The remarks will contain the majority of your content to include images, bullet 
 
 The following HTML markup can be used to include (but not limited to):
 
-   1. __Bold.__ Use HTML bold tags <b>__bold__</b> to surround text to be bolded.
-   2. _Italics.__ Use HTML italic tags <i>_italics_</i> to surround text to be italicized.
-   3. Underline. Use HTML underline tags <u>underline</u> to surround text to be underlined.
-   4. Combine tags to underline, bold, and italicize text in combination (<b><i><u>__combined tags__</u></i></b>)
-      Note: Make sure tags are correctly nested. Avoid overlapping tags like this:<b><i>incorrect</b></i>.
-   5. Use <para></para> tags to add paragraphs to the remarks text.
-   6. __Headings.__ To place headings within your remarks use the following tag sequence:<big><b><u>__Heading__</u></b></big>.
-      Follow the heading with a line break (<br/>) or empty paragraph (<para></para>) to force a new line.
-   7. HTML Entity Type references. All Entity type references are supported. Type references such as &lt; for < and &gt; for > are the most common. A complete list of type references can be found [here]( http://www.w3schools.com/tags/ref_types.asp)
+   1. __Bold.__ Use HTML bold tags \<b>__bold__\</b> to surround text to be bolded.
+   2. _Italics.__ Use HTML italic tags \<i>_italics_\</i> to surround text to be italicized.
+   3. Underline. Use HTML underline tags \<u>underline\</u> to surround text to be underlined.
+   4. Combine tags to underline, bold, and italicize text in combination (\<b>\<i>\<u>__combined tags__\</u>\</i>\</b>)
+      Note: Make sure tags are correctly nested. Avoid overlapping tags like this:\<b>\<i>incorrect\</b>\</i>.
+   5. Use \<para>\</para> tags to add paragraphs to the remarks text.
+   6. __Headings.__ To place headings within your remarks use the following tag sequence:\<big>\<b>\<u>__Heading__\</u>\</b>\</big>.
+      Follow the heading with a line break (\<br/>) or empty paragraph (\<para>\</para>) to force a new line.
+   7. HTML Entity Type references. All Entity type references are supported. Type references such as &lt; for \< and &gt; for > are the most common. A complete list of type references can be found [here]( http://www.w3schools.com/tags/ref_types.asp)
 
 ###Document Structure
 
 Add paragraphs, tables, and lists to your triple-slash comments to add some additional structure. Most commonly this will be in the __remarks__ section of a particular header where you will be writing most of your content.
 
-   1. Paragraph. Paragraphs use the <para>new paragraph of text '</para>' tags. Place them within the remarks xml element as needed.
+   1. Paragraph. Paragraphs use the \<para>new paragraph of text '\</para>' tags. Place them within the remarks xml element as needed.
 
    2. Lists. Lists can be bulleted or numbered. A bulleted list is formatted as follows:
 
@@ -1347,7 +1347,7 @@ Use an exclude comment on all shared internal public and protected members:
 
 ####1. Links to Other Classes and Types Within the Same Assembly
 
-Links to other classes can use either a <see cref="link to Namespace+class here"/> tag (Note: Document! X can also use a special "%"link goes here"%" double percent sign syntax. However use of the <see cref=””/> is preferred as use of the %%’s creates a dependency on Document! X as the comment generation tool). The link must include the fully qualified class or type name and the class or type must be in the same assembly as the referencing class or type using the <see cref/> tag.
+Links to other classes can use either a \<see cref="link to Namespace+class here"/> tag (Note: Document! X can also use a special "%"link goes here"%" double percent sign syntax. However use of the \<see cref=””/> is preferred as use of the %%’s creates a dependency on Document! X as the comment generation tool). The link must include the fully qualified class or type name and the class or type must be in the same assembly as the referencing class or type using the \<see cref/> tag.
 
 For example:
 
@@ -1371,7 +1371,7 @@ Links to external content use HTML <a href="link URI"/>link text here</a> conven
 
 For example: www.arcgis.com links to www.arcgis.com 
 ```C#
-<a href="www.arcgis.com"/>www.arcgis.com</a>
+\<a href="www.arcgis.com"/>www.arcgis.com\</a>
 ```
 Note: try to avoid using href style links as they launch the user off our documentation site.
 
@@ -1380,7 +1380,7 @@ Note: try to avoid using href style links as they launch the user off our docume
 The key when adding links is ensuring that the links are not broken when the generated HTML pages are incorporated into the various Reference API help products. All local images such as screenshots, diagrams, icons, and bitmaps that you want to reference in the code comments must be copied to the __\ArcGIS\SharedArcGIS\SDK\Images__ folder and checked in to Star Team. Linking to external image content is a 3 step process:
 
   **Step 1:** Copy the image to the __\ArcGIS\SharedArcGIS\SDK\Images__ folder. This folder will have been added into the source code folder structure within Star Team.
-  **Step 2:** Add the image link into the source code comment block (either within the summary or remarks section) using an HTML <img> tag. Given an image named “screenshot1.png”, use this path exactly in the src attribute: <img src=”images/screenshot1.png” alt=”Tooltip or Alternate text here”/>. All links to image content must use a URI path component of src=”images/<your image name + suffix here>”. This path is case sensitive and the slash needs to be a forward slash. Any images that do not follow this convention will end up as a broken link on the output HTML. 
+  **Step 2:** Add the image link into the source code comment block (either within the summary or remarks section) using an HTML \<img> tag. Given an image named “screenshot1.png”, use this path exactly in the src attribute: \<img src=”images/screenshot1.png” alt=”Tooltip or Alternate text here”/>. All links to image content must use a URI path component of src=”images/\<your image name + suffix here>”. This path is case sensitive and the slash needs to be a forward slash. Any images that do not follow this convention will end up as a broken link on the output HTML. 
   **Step 3:** Check in to Star Team the image added to the \ArcGIS\SharedArcGIS\SDK\Images folder.
 
 Note: The image path component must be “images/....” exactly or the link will be broken in the output HTML.
@@ -1393,7 +1393,7 @@ Other guidelines for image content:
 
 ####3. Links to Source Code Content, DAML files and XML
 
-Authors can add code snippets and/or links to external source code content to an <example> section within a triple-slash code comment block. Code examples will be positioned by Document! X at the bottom of each page underneath “Remarks” within a section titled “Example”. Document! X colorizes code examples to aid in visual interpretation of code sample syntax (e.g. use of green for comments, blue for keywords, black for code, etc.).
+Authors can add code snippets and/or links to external source code content to an \<example> section within a triple-slash code comment block. Code examples will be positioned by Document! X at the bottom of each page underneath “Remarks” within a section titled “Example”. Document! X colorizes code examples to aid in visual interpretation of code sample syntax (e.g. use of green for comments, blue for keywords, black for code, etc.).
 
 Source code example files that will be used as examples have to be added to your team’s module __\ArcGIS\ArcGISDesktop\SDK\Examples__ subfolder and checked in to Star Team. There should be a corresponding subfolder within “Examples” for each module:
 
@@ -1410,7 +1410,7 @@ Here, for example, is the subfolder for the Core.Geometry API reference code exa
 
 ![GeometryCodeExamples.png](images/APIRefGuide/GeometryCodeExamples.png "API Documentation reference -Geometry Code Excamples")
  
-Links to code files located within your respective StarTeam Example subfolder are added using a <example>__<code></code>__</example> tag. 
+Links to code files located within your respective StarTeam Example subfolder are added using a \<example>__\<code>\</code>__\</example> tag. 
 
 The code tag has three important attributes:
 
@@ -1418,7 +1418,7 @@ The code tag has three important attributes:
    * A region attribute that correlates to a #region #endregion block in your source code
    * A lang attribute that will provide correct colorization of the example code
 
-<code></code> tags must be nested within a parent <example></example> tag to ensure correct colorization and placement of the code sample within the pages’ examples sections. 
+\<code>\</code> tags must be nested within a parent \<example>\</example> tag to ensure correct colorization and placement of the code sample within the pages’ examples sections. 
 
 Here is an example within the Core.Geometry API, EnvelopeBuilder.cs file triple-slash that embeds a code example from the “GeometryCodeExamples.cs”. Note that the code tag references a region named “Example1”. It is assumed that #region Example1 exists in the referenced source file (your regions can be called any name of your choosing).
 
@@ -1489,11 +1489,11 @@ Build errors in code examples should be treated the same as a breaking error in 
 
 It is a 5 step process:
 
-   **Step 1:** Copy the content file to the __\ArcGIS\SharedArcGIS\SDK\Examples\<sub-folder>__ folder. This folder should have been added into the source code folder structure within Star Team
+   **Step 1:** Copy the content file to the __\ArcGIS\SharedArcGIS\SDK\Examples\\<sub-folder>__ folder. This folder should have been added into the source code folder structure within Star Team
 
-   **Step 2:** Add an <example></example> tag directly underneath the <remarks></remarks> section within the triple-slash comment block. The example tag must be added after the remarks or it will not be shown.
+   **Step 2:** Add an \<example>\</example> tag directly underneath the \<remarks>\</remarks> section within the triple-slash comment block. The example tag must be added after the remarks or it will not be shown.
 
-   **Step 3:** Add the \<code\>\</code\> tag to the <example> section. Given a source code file names “example.cs”, use this path exactly within the code tag’s source attribute: \<code title=”Title” source=”..\..\ArcGIS\SharedArcGIS\SDK\Examples\<sub-folder\>\example.cs” lang=”CS”/\>. As with images, there can be no deviation in this path component. It must be ”..\..\ArcGIS\ SharedArcGIS \SDK\Examples\\<sub-folder>\” exactly whether the file location exists on your local harddrive or not.
+   **Step 3:** Add the \<code\>\</code\> tag to the \<example> section. Given a source code file names “example.cs”, use this path exactly within the code tag’s source attribute: \<code title=”Title” source=”..\..\ArcGIS\SharedArcGIS\SDK\Examples\\<sub-folder\>\example.cs” lang=”CS”/\>. As with images, there can be no deviation in this path component. It must be ”..\..\ArcGIS\ SharedArcGIS \SDK\Examples\\\<sub-folder>\” exactly whether the file location exists on your local harddrive or not.
 
    **Step 4:** Set the “lang” attribute to ensure proper colorization of the code. Values to use are:
 
@@ -1504,7 +1504,7 @@ It is a 5 step process:
 
 A complete list of all possible values can be found here: _language attribute values.Specifying a \<code\> tag without a language attribute will automatically assume C# which may not be correct. 
 
-   **Step 5:** Check in to Star Team the content file added to the __\ArcGIS\SharedArcGIS\SDK\Examples\<sub-folder>\__ folder.
+   **Step 5:** Check in to Star Team the content file added to the __\ArcGIS\SharedArcGIS\SDK\Examples\\<sub-folder>\__ folder.
 
 Note: You can add multiple \<code> tags to an \<example\>\</example\> section__ (but only __one__ example section to a comment block). Each code example that is added will show up as a tab on the example tab strip (added to the generated HTML documentation page). This is particularly important if you want to add a VB and a CS code example to the API Reference for your classes and methods.
 
@@ -1542,9 +1542,9 @@ Code examples can be included without referencing external content by copy-pasti
  ///</example>
 ```
       
-You must always escape the < and > characters when embedded within \<code> sections. Because Document! X uses the %...% syntax for shortcut links i.e. %Class.Member%, the literal '%' characters must also be escaped with a '/' (like so: /%) to show a percent sign in output documentation. 
+You must always escape the \< and \> characters when embedded within \<code> sections. Because Document! X uses the %...% syntax for shortcut links i.e. %Class.Member%, the literal '%' characters must also be escaped with a '/' (like so: /%) to show a percent sign in output documentation. 
 
-CDATA sections can be used in the \<code> tag to escape special characters (like '%'  or ‘\<’). A CDATA section will leave HTML type refs unchanged. For example &lt; and &gt; within a CDATA section will remain as "&lt;" and "&gt;" rather than < and >.
+CDATA sections can be used in the \<code> tag to escape special characters (like '%'  or ‘\<’). A CDATA section will leave HTML type refs unchanged. For example &lt; and &gt; within a CDATA section will remain as "&lt;" and "&gt;" rather than \< and \>.
 
 In this example, a CDATA section is used to prevent the '%' signs used in the SQL Query Clause from being interpreted as a class href:
 
@@ -1554,18 +1554,18 @@ In this example, a CDATA section is used to prevent the '%' signs used in the SQ
 ///</code>
 ```
 
-You can include code examples inside the <remarks> section but they will __not__ be colorized and will require manual formatting using HTML line breaks, “\<br/\>”, or a \<pre\>...\</pre\> tag pair.
+You can include code examples inside the \<remarks> section but they will __not__ be colorized and will require manual formatting using HTML line breaks, “\<br/\>”, or a \<pre\>...\</pre\> tag pair.
 
  
 ###XML and DAML Code Examples
 
-__XAML__ and __DAML__ files can be added using the same techniques for DotNet source code. Either reference an external source code file (whether it be .xml, .xaml, etc.) or copy-paste xml or daml into the \<code\>\</code\> block directly (and then escape all the ‘<’ and ‘>’ characters). Change the language attribute to lang="XAML" to get the correct colorization and syntax.
+__XAML__ and __DAML__ files can be added using the same techniques for DotNet source code. Either reference an external source code file (whether it be .xml, .xaml, etc.) or copy-paste xml or daml into the \<code\>\</code\> block directly (and then escape all the ‘\<’ and ‘>’ characters). Change the language attribute to lang="XAML" to get the correct colorization and syntax.
 
 ```C#
 ///<code title="Example Config.xml (DAML)" source=" ArcGISDesktop\SDK\Examples\Config.xml" lang="XAML"></code>
 ```
 
-Here is an example of XAML copied and pasted within the \<code\>\</code\> tags. Note how the ‘<’ and ‘>’ characters have been replaced by their HTML entity reference equivalents (‘&lt;’ and ‘&gt;’).
+Here is an example of XAML copied and pasted within the \<code\>\</code\> tags. Note how the ‘\<’ and ‘>’ characters have been replaced by their HTML entity reference equivalents (‘&lt;’ and ‘&gt;’).
 ```C#
 ///<example>
 /// <para>Example XAML</para>
