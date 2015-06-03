@@ -7,7 +7,7 @@
  * [Check out source code and other support files](API_Guide#check-out-source-code-and-other-support-files)
 * [Quick Reference Guide](API_Guide#quick-reference-guide)
  * [For Classes, Structs, and Delegates :](API_Guide#for-classes-structs-and-delegates)
- * [For Interfaces:](API_Guide#for-interfaces:)
+ * [For Interfaces:](API_Guide#for-interfaces)
  * [For Enums](API_Guide#for-enums)
  * [For Fields](API_Guide#for-fields)
  * [For Properties](API_Guide#for-properties)
