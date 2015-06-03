@@ -868,7 +868,7 @@ You must complete the following steps prior to documenting (refer to the Quick G
    * Checkout your respective ArcGIS\ArcGISDesktop\ArcGISxxxx (e.g. ArcGISMapping, ArcGISCatalog, etc.), depending on which sub-folder pertains to your content.
    * Run GetBuildRelease script from SharedArcGIS\Build\GetBuildScripts (this ensures your build is in-sync with the code you just checked-out – assuming you checked out the latest configuration)
 
-###**Step1:** Open the Visual Studio Solution File for Your Respective Module
+###**Step 1:** Open the Visual Studio Solution File for Your Respective Module
 
 Within the \ArcGIS\ArcGISDesktop hierarchy, navigate to the location of your respective solution file that contains the managed code you will be commenting. Double-click on the “.sln” solution file to open it. Make sure the Solution Explorer pane is displayed within Visual Studio. If you do not have a side pane (like ArcGIS Pro Dock Panes) entitled "Solution Explorer" then go to the View->Solution Explorer menu option (or Ctrl+W, S key combination) to display it.
 
