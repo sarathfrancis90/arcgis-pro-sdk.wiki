@@ -1610,7 +1610,7 @@ Links to external web content such as other online documentation pages or refere
 
 #####Documentation Team Guide
 
-Refer to the _Documentation Team Guide_ for help on writing guidelines.  If you do not find answers for your question in this guide, contact Catherine Ortiz.
+Refer to the <u>_[Documentation Team Guide](http://docresources.esri.com/docguide/)</u>_ for help on writing guidelines.  If you do not find answers for your question in this guide, contact Catherine Ortiz.
 
 Quick links to some useful topics in this guide are:
 
