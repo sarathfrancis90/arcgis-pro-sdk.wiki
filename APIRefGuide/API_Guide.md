@@ -14,7 +14,7 @@ The purpose of this guide is to provide you, the author, with step by step instr
 ##Prerequisites
 
 You will need the following software installed to author Reference API content:
-* Either Visual Studio 2012 and Visual Studio Update 4 (or the latest update if it has since rev’d since this document was written). Note: the version of Visual Studio should always exactly match the version of the solution (.sln) files used for the __ArcGIS Professional code base__ (not the version used for the SDK or samples). This version will change over time.
+* Either Visual Studio 2012 and Visual Studio Update 4 (or the latest update if it has since rev’d since this document was written). Note: the version of Visual Studio should always exactly match the version of the solution (.sln) files used for the <u>__ArcGIS Professional code base__</u> (not the version used for the SDK or samples). This version will change over time.
 * [Visual Studio Spell Checker extension](http://visualstudiogallery.msdn.microsoft.com/7c8341f1-ebac-40c8-92c2-476db8d523ce)
 * <a href = "\\esri.com\Software\Desktop\DesktopA-L\Innovasys\DocumentX\2013">Document! X for Innovasys.</a>. This requires a license. You must request this software through your Manager
 * [Star Team – the install document](http://devinfo/sites/DeveloperCentral/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2fsites%2fDeveloperCentral%2fShared%20Documents%2fStarTeam%20Documents&View=%7b4652831D%2d65B5%2d47FC%2d9D7D%2d4388EC6DFC2A%7d)
@@ -198,7 +198,7 @@ You do NOT need to comment any internal classes or methods. For details on how t
 
 ###For Classes, Structs, and Delegates :
 
-Add a summary and remarks xml code comment element. The summary is a single line. The remarks can be multiple lines using \<para>\</para> tags for additional structuring of content. Begin the summary sentence with a verb. 
+Add a summary and remarks xml code comment element. The summary is a single line. The remarks can be multiple lines using \<para>\</para> tags for additional structuring of content. Begin the summary sentence <u>with a verb</u>. 
 
 For example: “Opens the, Creates the, Returns the, Responds to, Represents a, Provides access to, etc.”
 
@@ -225,7 +225,7 @@ public sealed class Bookmark : PropertyChangedBase {
 
 ```
 
-Note: For __sentence descriptions__ in the \<summary>\</summary> or \<remarks>\</remarks> of any entity or member refer to the **Documentation Team Guide**
+Note: For __sentence descriptions__ in the \<summary>\</summary> or \<remarks>\</remarks> of any entity or member refer to the <u>**[Documentation Team Guide](http://docresources.esri.com/docguide/)**</u>
 
 ###For Interfaces:
 
@@ -253,15 +253,15 @@ Add a summary. Begin the summary with the phrase __"Specifies…”__
   public enum BookmarkType {
 ```
 
-Now, add comments to all __public and protected members__ of all public types.
+Now, add comments to all <u>__public and protected members__</u> of all public types.
 
 ###For Fields:
 
-Fields should __not__ be in the public API with the exception of public const (i.e. constants). Document constants with a summary.
+Fields should <u>__not__</u> be in the public API with the exception of public const (i.e. constants). Document constants with a summary.
 
 ###For Properties:
 
-Add a summary. If the Property is a __“getter”__, start the summary with the phrase “Gets the…” or “Gets if the…”. If the Property is a __“setter”__, start the summary with the phrase “Sets the…” or “Sets if the…”. If the Property is both a __“getter”__ and __“setter”__, start the summary with the phrase “Gets or sets the…” or “Gets and sets if the…”.
+Add a summary. If the Property is a __“getter”__, start the summary with the phrase “Gets the…” or “Gets if the…”. If the Property is a __“setter”__, start the summary with the phrase “Sets the…” or “Sets if the…”. If the Property is both a __“getter”__ <u>and</u> __“setter”__, start the summary with the phrase “Gets or sets the…” or “Gets and sets if the…”.
 
 ```c#
 /// <summary>
@@ -325,7 +325,7 @@ If an event is a CompositePresentationEvent, add a summary that begins with “Occ
   }
 ```
 
-Note that the OnSubscribe and OnUnsubscribe methods are protected within a __public sealed__ class and so are __excluded__ from the public API reference with an “\<exclude>\</exclude>” comment. Refer to the section __Excluding Types and Members from the API Reference__ section for details.
+Note that the OnSubscribe and OnUnsubscribe methods are protected within a <u>__public sealed__</u> class and so are __excluded__ from the public API reference with an “\<exclude>\</exclude>” comment. Refer to the section __Excluding Types and Members from the API Reference__ section for details.
 
 ###For Methods and Constructors:
 
@@ -457,7 +457,7 @@ Alternatively, consider using {} for angle brackets. For example Task\<IEnumerab
 
 ###For Protected Methods
 
-A protected member of a base class is accessible in a derived class only if the access occurs through the derived class type.  Follow these two simple rules to determine when to document a protected member and when to exclude it (because it cannot be accessed).
+A protected member of a base class is accessible in a derived class <u>only if the access occurs through the derived class type.</u>  Follow these two simple rules to determine when to document a protected member and when to exclude it (because it cannot be accessed).
 
 **Scenario 1:**
 
@@ -485,7 +485,7 @@ public sealed class APIBaseClass {
    protected void ProtectedMethod() {
 ```
 
-DocumentX will __not make this distinction for you__
+DocumentX will <u>__not make this distinction for you__</u>
 
 ###For value within an Enum
 
@@ -501,7 +501,7 @@ You can also run the spell checker from the Visual Studio Tools menu.
 
 ![Spell_Checker.png](images/APIRefGuide/Spell_Checker.png "Quick Reference Guide -  Spell Checker")
  
-Use the “Edit Documentation” Document! X Visual Studio extension to preview how your documentation will look on the output. Select the source file in the Solution Explorer, right click and select “Edit Documentation” from the context menu. A Documentation view of the source file will open in the Visual Studio. __You can also use the Edit Documentation view to add and update comment content__ if you prefer the WYSIWYG style of editing.
+Use the “Edit Documentation” Document! X Visual Studio extension to preview how your documentation will look on the output. Select the source file in the Solution Explorer, right click and select “Edit Documentation” from the context menu. A Documentation view of the source file will open in the Visual Studio. <u>__You can also use the Edit Documentation view to add and update comment content__</u> if you prefer the WYSIWYG style of editing.
 
 ![Edit_documentation.png](images/APIRefGuide/Edit_documentation.png "Quick Reference Guide -  Edit Documentation")
 
@@ -543,7 +543,7 @@ For namespaces in your API that will become Internal (post Beta) please include 
 
 “This namespace contains classes and configuration types that are reserved for esri internal use only”
 
-__Note:__ If you do not find your assembly’s folder or a specific namespace in your assembly, please create the folder for the assembly and\or the text file for the namespace in the assembly.
+<u>__Note:__</u> If you do not find your assembly’s folder or a specific namespace in your assembly, please create the folder for the assembly and\or the text file for the namespace in the assembly.
 
 **Step 3**: Create a Change Request in the SharedArcGIS\SDK of starteam and assign it to a SDK team member – Uma Harano or Wolfgang Kaiser.
 
@@ -555,9 +555,9 @@ To exclude a type and/or member from the generated API Reference or to suppress 
 
 ####Shared Internals
 
-“Internal” ArcGIS Pro managed code that is __scoped public__ (to enable access by other internal ESRI teams) __but__ is for internal ESRI use is referred to as “Shared Internals”. Shared Internal code is declared within an “Internal” namespace that follows the naming convention “ArcGIS.Desktop.Internal.XXXX”. 
+“Internal” ArcGIS Pro managed code that is __scoped public__ (to enable access by other internal ESRI teams) <u>__but__</u> is for internal ESRI use is referred to as “Shared Internals”. Shared Internal code is declared within an “Internal” namespace that follows the naming convention “ArcGIS.Desktop.Internal.XXXX”. 
 
-Shared internals use a standard triple-slash class (or interface) header (refer to the __Appendix, Shared Internals__ section and the __Step by Step Guide, Step 6__, for more details). In the example below, the public and protected class members on the shared internal class have been tagged with an __“\<exclude>”__ comment to suppress XML compiler warnings.
+Shared internals use a standard triple-slash class (or interface) header (refer to the __Appendix, Shared Internals__ section and the __Step by Step Guide, Step 6__, for more details). In the example below, the public and protected class members on the shared internal class have been <u>tagged with an __“\<exclude>”__ comment to suppress XML compiler warnings.</u>
 
 ```c#
 ///<summary>This namespace contains classes and 
@@ -594,8 +594,8 @@ To determine if you are dealing with a protected member in a public sealed class
 **Is the class declaration marked public AND sealed?**
 
 ```c#
-public sealed class ExamplePublicSealedClass __Yes__
-public class ExamplePublicClass __No__
+public sealed class ExamplePublicSealedClass <u>__Yes__</u>
+public class ExamplePublicClass <u>__No__</u>
 ```
 
 If this is a public sealed class – use an exclude comment on the protected members
@@ -604,7 +604,7 @@ If this is a public sealed class – use an exclude comment on the protected membe
 /// <summary>
     /// This class is <b><u>in</u></b> the public API
     /// </summary>
-    public sealed class SpecificClass : BaseClass {
+    public <u>sealed</u> class SpecificClass : BaseClass {
 
         /// <summary>
         /// This method is <b><u>in</u></b> the public API
@@ -726,12 +726,12 @@ Note: refer to the __Excluding Types and Members from the API Reference__ sectio
       * Interfaces
       * Use <exclude></exclude> for all public and protected members
 
-In order of priority, public class declarations __are to be commented first__. Public interface declarations second, public struct declarations third and enum declarations fourth. Members should be commented after all the type declarations are complete. In some cases, you, the author, may not know the purpose of a particular member and may need to consult with the DEV (and perhaps have them comment it).
+In order of priority, public class declarations <u>__are to be commented first__.</u> Public interface declarations second, public struct declarations third and enum declarations fourth. Members should be commented after all the type declarations are complete. In some cases, you, the author, may not know the purpose of a particular member and may need to consult with the DEV (and perhaps have them comment it).
 
 ###What Does Not Need To Be Commented For the DotNet Reference API?
 
-   * Any types or members __not__ in the above listed assemblies (public, internal, private, or otherwise).
-   * Any internal or private types in any of the managed code assemblies (with the exception of shared internals).
+   * Any types or members _<u>_not__ in the above listed assemblies</u> (public, internal, private, or otherwise).
+   * Any <u>internal or private types</u> in any of the managed code assemblies (with the exception of shared internals).
    * Any public, protected, internal, or private members within any internal or private types in any of the assemblies (for example, a class marked as “internal” that exposes a public method does not need that public method commented).
 
 ###XML Code Comment Compiler Warnings in Visual Studio
@@ -740,11 +740,11 @@ The following compiler warnings are currently checked in the build.
 
 1570,1572,1573,1574,1584,1587,1591
 
-Refer to [SDK Gallery](http://sdkgallery) and the link  [__“API Reference Build Warnings__”](http://testbuild:82/XMLWarnings.php?) to check your respective XML compiler warnings from the build:
+Refer to <u>[SDK Gallery](http://sdkgallery)</u> and the link  <u>[__“API Reference Build Warnings__”](http://testbuild:82/XMLWarnings.php?)</u> to check your respective XML compiler warnings from the build:
 
 ![SDKGallery.png](images/APIRefGuide/SDKGallery.png "API Documentation reference -  SDK Gallery") 
  
-The intention is that SDK Leads and other authors will make a complete pass over all their respective source code areas adding comments to the required types and members to remove all compiler warnings.
+The intention is that SDK Leads and other authors will make <u>a complete pass over all their respective source code areas</u> adding comments to the required types and members to remove all compiler warnings.
  
 They compiler warnings are described in detail below:
 
@@ -754,7 +754,7 @@ __1591 – Missing XML comment for publicly visible type or member ‘type_name’ or 
 
 __1570 – XML comment on ‘type_name’ or ‘type_name.member’ has badly formed XML -- \<the actual error description is here> - for example, 'End tag 'member' does not match the start tag 'summary'__ (Note that this compiler warning has ‘badly’ formed English ;-)
 
-1570 is probably the second most common warning. It is raised if the XML comment you have authored has an XML error in it (for example you are missing a closing tag like “\</summary>”, or “\</remarks>”). It is an indicator that the XML in the referenced comment is not well formed. That means that “that” comment will NOT make its way into the output Assembly.XML file and so will be ~missing~ in the output documentation.
+1570 is probably the second most common warning. It is raised if the XML comment you have authored has an XML error in it (for example you are missing a closing tag like “\</summary>”, or “\</remarks>”). It is an indicator that the XML in the referenced comment is not well formed. <u>That means that “that” comment will NOT make its way into the output Assembly.XML file and so will be ~missing~ in the output documentation.</u>
 
 __1572- XML comment on ‘type_name.member’ has a param tag for ‘param_name’, but there is no parameter by that name__ – and –
 
@@ -902,7 +902,7 @@ Next, add a \<remarks> tag. Hit \<Enter> after the \</summary> tag to add a new 
     /// </summary>
     public class ExampleClass {
 ```
-Update the \<summary> tag with one or two lines describing the purpose of the type. __Begin the summary with a verb.__ For example: Opens the, Creates the, Returns the, Responds to, Represents a, Provides access to, etc.
+Update the \<summary> tag with one or two lines describing the purpose of the type. <u>__Begin the summary with a verb.__</u> For example: Opens the, Creates the, Returns the, Responds to, Represents a, Provides access to, etc.
 
 ```C#
     /// <summary>
@@ -1377,10 +1377,10 @@ Note: try to avoid using href style links as they launch the user off our docume
 
 ####2. Links to Image Content
 
-The key when adding links is ensuring that the links are not broken when the generated HTML pages are incorporated into the various Reference API help products. All local images such as screenshots, diagrams, icons, and bitmaps that you want to reference in the code comments must be copied to the __\ArcGIS\SharedArcGIS\SDK\Images__ folder and checked in to Star Team. Linking to external image content is a 3 step process:
+The key when adding links is ensuring that the links <u>are not broken when the generated HTML pages are incorporated into the various Reference API help products.</u> All local images such as screenshots, diagrams, icons, and bitmaps that you want to reference in the code comments must be copied to the __\ArcGIS\SharedArcGIS\SDK\Images__ folder and checked in to Star Team. Linking to external image content is a 3 step process:
 
   **Step 1:** Copy the image to the __\ArcGIS\SharedArcGIS\SDK\Images__ folder. This folder will have been added into the source code folder structure within Star Team.
-  **Step 2:** Add the image link into the source code comment block (either within the summary or remarks section) using an HTML \<img> tag. Given an image named “screenshot1.png”, use this path exactly in the src attribute: \<img src=”images/screenshot1.png” alt=”Tooltip or Alternate text here”/>. All links to image content must use a URI path component of src=”images/\<your image name + suffix here>”. This path is case sensitive and the slash needs to be a forward slash. Any images that do not follow this convention will end up as a broken link on the output HTML. 
+  **Step 2:** Add the image link into the source code comment block (either within the summary or remarks section) using an HTML \<img> tag. Given an image named “screenshot1.png”, <u>use this path exactly</u> in the src attribute: \<img src=”images/screenshot1.png” alt=”Tooltip or Alternate text here”/>. All links to image content must use a URI path component of src=”images/\<your image name + suffix here>”. This path is case sensitive and the slash needs to be a forward slash. Any images that do not follow this convention will end up as a broken link on the output HTML. 
   **Step 3:** Check in to Star Team the image added to the \ArcGIS\SharedArcGIS\SDK\Images folder.
 
 Note: The image path component must be “images/....” exactly or the link will be broken in the output HTML.
@@ -1473,7 +1473,7 @@ namespace ForGeometryAPI {
     }
 }
 ```
-**_Only the content within “region Example1” (highlighted) will be included in the API Reference output._**
+<u>**_Only the content within “region Example1” (highlighted) will be included in the API Reference output._**</u>
 
 #####Build
 
@@ -1502,11 +1502,11 @@ It is a 5 step process:
       * Lang=”XML” for XML or DAML.
       * Lang=”XAML” for WPF XAML files
 
-A complete list of all possible values can be found here: _language attribute values.Specifying a \<code\> tag without a language attribute will automatically assume C# which may not be correct. 
+A complete list of all possible values can be found here: _[language attribute values](http://www.ewoodruff.us/shfbdocs/html/7f03ba39-09f8-4320-bdbd-ed31a3bd885f.htm).Specifying a \<code\> tag without a language attribute will automatically assume C# which may not be correct. 
 
    **Step 5:** Check in to Star Team the content file added to the __\ArcGIS\SharedArcGIS\SDK\Examples\\<sub-folder>\__ folder.
 
-Note: You can add multiple \<code> tags to an \<example\>\</example\> section__ (but only __one__ example section to a comment block). Each code example that is added will show up as a tab on the example tab strip (added to the generated HTML documentation page). This is particularly important if you want to add a VB and a CS code example to the API Reference for your classes and methods.
+Note: You can add __multiple \<code> tags to an \<example\>\</example\> section__ (but only __one__ example section to a comment block). Each code example that is added will show up as a tab on the example tab strip (added to the generated HTML documentation page). This is particularly important if you want to add a VB and a CS code example to the API Reference for your classes and methods.
 
 This is an example of multiple \<code\>\</code\> tags added to the \<example\>\</example\> section. They are all of different languages. Document! X will construct a tab string under the Example section to show each code example added.
 
@@ -1542,7 +1542,7 @@ Code examples can be included without referencing external content by copy-pasti
  ///</example>
 ```
       
-You must always escape the \< and \> characters when embedded within \<code> sections. Because Document! X uses the %...% syntax for shortcut links i.e. %Class.Member%, the literal '%' characters must also be escaped with a '/' (like so: /%) to show a percent sign in output documentation. 
+<u>You must always escape the \< and \> characters when embedded within \<code> sections.</u> Because Document! X uses the %...% syntax for shortcut links i.e. %Class.Member%, the literal '%' characters must also be escaped with a '/' (like so: /%) to show a percent sign in output documentation. 
 
 CDATA sections can be used in the \<code> tag to escape special characters (like '%'  or ‘\<’). A CDATA section will leave HTML type refs unchanged. For example &lt; and &gt; within a CDATA section will remain as "&lt;" and "&gt;" rather than \< and \>.
 
