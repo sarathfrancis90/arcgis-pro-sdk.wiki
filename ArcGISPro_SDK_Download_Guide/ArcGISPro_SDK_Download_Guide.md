@@ -29,7 +29,7 @@ Please follow the below steps for downloading and installing ArcGIS Pro 1.1 SDK 
 
 **Step 9**: Repeat the same for the **ArcGIS Pro SDK for .NET (Utilities)**.  
 
-**Step 10**: The green check mark at the right side of each link confirms that it is installed.  
+**Step 10**: The green check mark at the right side of each link indicates that it is installed.  
 
 ![Green_Check.png](images/ArcGISPro_SDK_Download_Guide/Green_Check.png "ArcGIS Pro SDK Green Check") 
 
@@ -58,4 +58,11 @@ Please follow the below steps for downloading and installing ArcGIS Pro 1.1 SDK 
 **Step 19**: Verify that the **ArcGIS Pro Add-ins** option is present in the sub menu.  
 
 ![ArcGIS_Pro_Addins_VB.png](images/ArcGISPro_SDK_Download_Guide/ArcGIS_Pro_Addins_VB.png "ArcGIS Pro SDK ArcGIS Pro Addins VB")  
+
+
  
+###FAQ.
+
+**1.**  I am getting **ArcGIS Pro 1.1 not found** when a New Project is created.  
+![No_ArcGIS_Pro.png](images/ArcGISPro_SDK_Download_Guide/No_ArcGIS_Pro.png "ArcGIS Pro SDK No ArcGIS Pro") 
+**Ans:**    Install ArcGIS Pro 1.1 software before working with ArcGIS pro SDK.
