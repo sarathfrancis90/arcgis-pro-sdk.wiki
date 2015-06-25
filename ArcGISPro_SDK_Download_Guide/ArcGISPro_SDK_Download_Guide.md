@@ -53,7 +53,7 @@ Please follow the below steps for downloading and installing ArcGIS Pro 1.1 SDK 
 
 **Step 17**: Select **Visual Basic** from the Installed Templates section.  
 
-**Step 18**: Choose **ArcGIS** fro the drop down menu.  
+**Step 18**: Choose **ArcGIS** from the drop down menu.  
 
 **Step 19**: Verify that the **ArcGIS Pro Add-ins** option is present in the sub menu.  
 
