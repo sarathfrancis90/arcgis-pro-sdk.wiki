@@ -21,8 +21,13 @@ Please follow the below steps for downloading and installing ArcGIS Pro 1.1 SDK 
 ![VS_Restart.png](images/ArcGISPro_SDK_Download_Guide/VS_Restart.png "ArcGIS Pro SDK VS Restart")  
 **Step 8**: Once Visual Studio is restarted, Click on the **New Project** from the Start Page.  
 ![VS_Startnew_Project.png](images/ArcGISPro_SDK_Download_Guide/VS_Startnew_Project.png "ArcGIS Pro SDK VS Start New_Project")  
-**Step 9**: Select **Visual C#** from the left side Navigation Menu.  
+**Step 9**: Verify that **Installed** section is selected in the left side Navigation Menu.
+	    Select **Visual C#** from the Installed Templates section
 	    Choose **ArcGIS** fro the drop down menu.  
 	    Verify that the **ArcGIS Pro Add-ins** option is present in the sub menu.  
-![ArcGIS_Pro_Addins.png](images/ArcGISPro_SDK_Download_Guide/ArcGIS_Pro_Addins.png "ArcGIS Pro SDK ArcGIS Pro Addins") 
+![ArcGIS_Pro_Addins_CS.png](images/ArcGISPro_SDK_Download_Guide/ArcGIS_Pro_Addins_CS.png "ArcGIS Pro SDK ArcGIS Pro Addins CS")  
+**Step 10**: Select **Visual Basic** from the Installed Templates section.  
+	    Choose **ArcGIS** fro the drop down menu.  
+	    Verify that the **ArcGIS Pro Add-ins** option is present in the sub menu.  
+![ArcGIS_Pro_Addins_VB.png](images/ArcGISPro_SDK_Download_Guide/ArcGIS_Pro_Addins_VB.png "ArcGIS Pro SDK ArcGIS Pro Addins VB")  
  
