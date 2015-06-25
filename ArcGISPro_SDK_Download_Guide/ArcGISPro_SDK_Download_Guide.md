@@ -9,7 +9,7 @@ Please follow the below steps for downloading and installing ArcGIS Pro 1.1 SDK 
 
 **Step 3**: Click on the **Online** Option from left side menu of the **Extensions and Updates** Window.    
 
-![Online_Option.png](images/ArcGISPro_SDK_Download_Guide/Online_Option.png "ArcGIS Pro SDK Download Online button")  
+![Online_Option1.png](images/ArcGISPro_SDK_Download_Guide/Online_Option1.png "ArcGIS Pro SDK Download Online button")  
 
 **Step 4**: Type **ArcGIS Pro SDK** in the **Search** box in the top right corner of the **Extensions and Updates** Window.  
 
@@ -17,7 +17,7 @@ Please follow the below steps for downloading and installing ArcGIS Pro 1.1 SDK 
 
 **Step 5**: Click on the download button to install the **ArcGIS Pro SDK for .NET.**  
 
-![Download_Templates.png](images/ArcGISPro_SDK_Download_Guide/Download_Templates.png "ArcGIS Pro SDK Download button")  
+![Download_Templates1.png](images/ArcGISPro_SDK_Download_Guide/Download_Templates1.png "ArcGIS Pro SDK Download button")  
 
 **Step 6**: Click on the **Install** button in the **Download and Install** dialog box  
 
