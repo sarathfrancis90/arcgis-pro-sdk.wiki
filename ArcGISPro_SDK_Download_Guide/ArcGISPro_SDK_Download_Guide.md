@@ -47,7 +47,7 @@ Please follow the below steps for downloading and installing ArcGIS Pro 1.1 SDK 
 
 **Step 15**: Verify that the **ArcGIS Pro Add-ins** option is present in the sub menu.  
 
-![ArcGIS_Pro_Addins_CS.png](images/ArcGISPro_SDK_Download_Guide/ArcGIS_Pro_Addins_CS.png "ArcGIS Pro SDK ArcGIS Pro Addins CS")  
+![ArcGIS_Pro_Addins_CS1.png](images/ArcGISPro_SDK_Download_Guide/ArcGIS_Pro_Addins_CS1.png "ArcGIS Pro SDK ArcGIS Pro Addins CS")  
 
 
 
