@@ -13,7 +13,7 @@ Please follow the below steps for downloading and installing ArcGIS Pro 1.1 SDK 
 **Step 6**: Click on the **Install** button in the **Download and Install** dialog box
 ![SDK_Install.png](images/ArcGISPro_SDK_Download_Guide/SDK_Install.png "ArcGIS Pro SDK Install button")  
 **Step 5**: Once the install is completed, a green check mark appears on the top right corner.    
-            Click on the **ArcGIS Pro SDK for .NET (Snippets)**, **Download** and **Install* it following the similar steps.  
+            Click on the **ArcGIS Pro SDK for .NET (Snippets)**, **Download** and **Install** it following the similar steps.  
 	    Repeat the same for the **ArcGIS Pro SDK for .NET (Utilities)**.  
 **Step 6**: The green check mark at the right side of each link confirms that it is installed.    
 ![Green_Check.png](images/ArcGISPro_SDK_Download_Guide/Green_Check.png "ArcGIS Pro SDK Green Check") 
