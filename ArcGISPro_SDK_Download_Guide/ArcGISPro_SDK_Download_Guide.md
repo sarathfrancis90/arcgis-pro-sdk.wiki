@@ -29,7 +29,7 @@ Please follow the below steps for downloading and installing ArcGIS Pro 1.1 SDK 
 
 **Step 9**: The green check mark at the right side of each link indicates that it is installed.  
 
-![Green_Check.png](images/ArcGISPro_SDK_Download_Guide/Green_Check.png "ArcGIS Pro SDK Green Check") 
+![Green_Check1.png](images/ArcGISPro_SDK_Download_Guide/Green_Check1.png "ArcGIS Pro SDK Green Check") 
 
 **Step 10**: Restart Visual Studio by clicking the **Restart Now** at the bottom right corner of the **Extensions and Updates** Window.  
 
