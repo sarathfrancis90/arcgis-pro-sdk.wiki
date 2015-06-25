@@ -5,7 +5,7 @@ Please follow the below steps for downloading and installing ArcGIS Pro 1.1 SDK 
 
 **Step 2**: Click on the **Tools** menu and choose **Extensions and Updates** option from the Start page.  
 
-![VS_StartPage.png](images/ArcGISPro_SDK_Download_Guide/VS_StartPage.png "ArcGIS Pro SDK Download VS Start Page")  
+![VS_StartPage1.png](images/ArcGISPro_SDK_Download_Guide/VS_StartPage1.png "ArcGIS Pro SDK Download VS Start Page")  
 
 **Step 3**: Click on the **Online** Option from left side menu of the **Extensions and Updates** Window.    
 
